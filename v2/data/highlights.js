@@ -1,5 +1,11 @@
-// One entry per paper. The first entry opens the carousel.
 const highlights = [
+  {
+    "title": "Connecting Genotype to Phenotype",
+    "description": "How do differences in DNA shape disease risk in people, flowering time in plants, and microbial adaptation? Explore our seven research areas →",
+    "url": "research/index.html",
+    "image": "images/highlights/research-atlas-landscape.webp",
+    "alt": "Twenty close-ups from lab research, including tomato specimens, fluorescence microscopy, Circos plots, a nanopore illustration, and a Galaxy workflow."
+  },
   {
     "title": "Panagram",
     "citation": "Jenike et al., 2026",

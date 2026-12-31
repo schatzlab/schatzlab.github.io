@@ -9,8 +9,10 @@ function showSlide(position) {
   get("#art").src = slide.image;
   get("#paper").href = slide.url;
   get("#title").textContent = slide.title;
-  get("#byline").textContent = slide.citation;
-  get("#journal").textContent = slide.journal;
+  get("#paper").target = slide.url.startsWith("https://") || slide.url.startsWith("http://") ? "_blank" : "_self";
+  get("#citation").style.display = slide.citation ? "" : "none";
+  get("#byline").textContent = slide.citation || "";
+  get("#journal").textContent = slide.journal || "";
   get("#desc").textContent = slide.description;
   get("output").textContent = String(current + 1).padStart(2, "0") + " / " + total;
 }

@@ -1,3 +1,4 @@
 # Website tasks
 
-- [ ] Add a carousel of lab photos to the People page. Include the 2024 group photo in `images/people/lab-2024.png`.
+- [x] Add a gallery of lab photos to the People page, including the 2024 group photo.
+- [x] Create a scientific image atlas for the Research page and a landscape version for the first homepage carousel slide.
