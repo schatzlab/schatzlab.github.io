@@ -16,7 +16,7 @@
     <a href="people/index.html">People</a>
     <a href="news/index.html">News</a>
     <a href="events/index.html">Events</a>
-    <a href="https://schatz-lab.org/apply/">Join us ↗</a></div></nav>`;
+    <a href="apply/index.html">Join us</a></div></nav>`;
   for (const link of container.querySelectorAll("nav a")) {
     link.href = new URL(link.getAttribute("href"), root);
     if (link.href.replace(/index\.html$/, "") === location.href.split(/[?#]/)[0].replace(/index\.html$/, "")) {
