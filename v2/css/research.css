@@ -17,7 +17,8 @@ main{width:calc(100% - 2 * var(--gutter));max-width:1160px;margin:auto;padding:3
 .map a:after{left:50%;width:1px;height:16px;bottom:-22px}
 .methods a:after{top:-23px}
 section{border-top:1px solid #cadde6;background:#fff;padding:42px clamp(16px,3vw,32px);display:grid;grid-template-columns:1.2fr 1fr;column-gap:5%;align-items:start;scroll-margin-top:8px}
-section:nth-of-type(even){grid-template-columns:1fr 1.2fr;background:#eaf3f8}
+section:nth-of-type(even){grid-template-columns:1fr 1.2fr}
+section:nth-of-type(odd){background:#eaf3f8}
 section h3{font-size:34px;margin:0}
 section p{margin:0}
 .question{color:#006b78;font:21px/1.33 Georgia,serif;margin:12px 0}
@@ -27,7 +28,7 @@ figure img{width:100%;height:auto;max-height:350px;object-fit:contain;display:bl
 figcaption{background:#eef6fa;padding:12px 18px;font-size:15px;line-height:1.45}
 .papers{grid-column:1/-1;margin-top:26px}
 .back{display:block;width:fit-content;margin:18px 0 0 auto;font-size:15px}
-footer{padding:26px 30px;background:#eef6fa;border-top:2px solid #88b8c2}
+footer{padding:26px 30px;background:#fbf3e2;border-top:2px solid #e0c38b}
 footer h3{margin:0}
 footer p{margin:8px 0 0}
 h4{font:22px Georgia,serif;color:#103859;margin:0}
