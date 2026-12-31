@@ -301,6 +301,13 @@ const events = [
     "location": "Los Angeles, CA"
   },
   {
+    "start": "2022-07-17",
+    "end": "2022-07-23",
+    "title": "Galaxy Community Conference",
+    "url": "https://galaxyproject.org/events/gcc2022/",
+    "location": "Minneapolis, MN"
+  },
+  {
     "start": "2022-06-06",
     "end": "2022-06-09",
     "title": "Advances in Genome Biology and Technology",
@@ -340,6 +347,13 @@ const events = [
     "end": "2021-10-22",
     "title": "American Society of Human Genetics",
     "url": "https://www.ashg.org/meetings/future-past/",
+    "location": "Virtual"
+  },
+  {
+    "start": "2021-06-28",
+    "end": "2021-07-10",
+    "title": "Galaxy Community Conference",
+    "url": "https://www.vibconferences.be/events/gcc2021-virtual-edition",
     "location": "Virtual"
   },
   {
