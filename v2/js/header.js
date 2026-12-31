@@ -1,4 +1,4 @@
-// Shared banner and navigation. Resolve Home relative to this script on every page.
+// Shared banner and navigation. Resolve preview links relative to this script on every page.
 (() => {
   const script = document.currentScript;
   const root = new URL("../", script.src);
@@ -11,13 +11,12 @@
 <nav><div class="wrap">
     <a href="index.html">Home</a>
     <a href="https://schatz-lab.org/research/">Research</a>
-    <a href="https://schatz-lab.org/teaching/">Teaching</a>
+    <a href="teaching/index.html">Teaching</a>
     <a href="https://schatz-lab.org/publications/">Publications</a>
     <a href="https://schatz-lab.org/people/">People</a>
     <a href="https://schatz-lab.org/apply/">Join us ↗</a></div></nav>`;
-  const home = container.querySelector("nav a");
-  home.href = new URL("index.html", root);
   for (const link of container.querySelectorAll("nav a")) {
+    link.href = new URL(link.getAttribute("href"), root);
     if (link.href.replace(/index\.html$/, "") === location.href.split(/[?#]/)[0].replace(/index\.html$/, "")) {
       link.setAttribute("aria-current", "page");
     }
