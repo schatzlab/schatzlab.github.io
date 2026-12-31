@@ -2,6 +2,17 @@
 .directory-head,.jump{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
 .directory-head{justify-content:space-between}
 .directory input{width:min(100%,300px);border:1px solid #bad1dd;border-radius:6px;padding:10px 12px;font:inherit;font-size:16px;color:#103656}
+.directory .lab-gallery{display:grid;gap:12px;padding:22px 0 0}
+.lab-gallery-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:center}
+/* Size the second row by the photos' aspect ratios to keep the full groups in view. */
+.lab-gallery-row:nth-child(2){grid-template-columns:1.33fr 1.83fr 1.33fr 2.77fr}
+.lab-gallery-pair{display:contents}
+.lab-gallery-row a{display:block;border-radius:7px}
+.lab-gallery-row a:hover,.lab-gallery-row a:focus-visible{outline:2px solid #00858c;outline-offset:3px}
+.lab-gallery img{display:block;width:100%;height:auto;border-radius:inherit}
+.lab-gallery-jxtx{overflow:hidden}
+.lab-gallery-jxtx img{transform:scale(1.36);transform-origin:center bottom}
+.lab-gallery p{margin:0;font-size:16px;text-align:right}
 .jump{gap:8px 28px;margin-top:18px;padding-bottom:16px;border-bottom:1px solid #cadde6;font-size:16px}
 .directory [role=status]:empty,.directory [hidden]{display:none}
 .directory section{padding:26px 0 34px}
@@ -30,6 +41,10 @@ a.portrait:hover, a.portrait:focus-visible{outline:2px solid #00858c;outline-off
 #pi h4+p{margin-top:4px;font-weight:550;color:#103656}
 #pi li .office{display:inline-block;font-size:15px;margin:0 18px 0 0}
 @media(max-width:760px){
+  .lab-gallery-row,.lab-gallery-row:nth-child(2){grid-template-columns:1fr}
+  .lab-gallery-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:center}
+  .lab-gallery-row:nth-child(2) .lab-gallery-pair:first-child{grid-template-columns:1.33fr 1.83fr}
+  .lab-gallery-row:nth-child(2) .lab-gallery-pair:last-child{grid-template-columns:1.33fr 2.77fr}
   #pi li{display:block;font-size:16px}
   #pi .portrait{float:left;width:36%;max-width:190px;margin:0 18px 12px 0}
   #pi h4{font-size:23px}
