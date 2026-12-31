@@ -49,3 +49,25 @@ li span{max-width:92ch}
 @media(min-width:450px) and (max-width:720px){.events .archive-layout{grid-template-columns:94px minmax(0,1fr)}}
 .events .years button[aria-pressed]{font-size:15px}
 .events .years button:nth-of-type(4){margin-top:12px}
+
+.publications .archive-layout{grid-template-columns:200px minmax(0,1fr)}
+.publications .years .year-divider{border-top:1px solid #cadde6;margin-top:12px;padding:14px 12px 7px}
+.publications li:not([hidden]){display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:center;padding:17px 12px}
+.publications .preview{display:grid;grid-template-columns:minmax(0,1fr) 60px;align-items:center;gap:20px}
+.publications .scholar-link{display:inline-block;margin-top:8px}
+.paper-number{font-size:14px;color:#557086;font-variant-numeric:tabular-nums}
+.publications img{width:60px;height:80px;object-fit:contain}
+.reference{font-size:15px;color:#425d72;margin-top:5px}
+@media(max-width:720px){
+  .publications .years{display:none}
+  .publications .archive-layout{display:block}
+  .publications select{display:block;max-width:44%}
+  .publications li{grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start;padding:14px 0;font-size:16px}
+  .publications .preview{grid-template-columns:minmax(0,1fr) 46px;gap:12px;align-items:start}
+  .publications img{width:46px;height:62px}
+  .reference{font-size:14px}
+}
+@media(max-width:480px){
+  .publications [role=search]{display:grid;grid-template-columns:1fr}
+  .publications input,.publications select{width:100%;max-width:none}
+}

@@ -37,12 +37,12 @@ function link(item) {
 
 const dateFormat = new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "UTC" });
 const latest = [...news].sort((a, b) => b.date.localeCompare(a.date));
-for (const item of latest.slice(0, 5)) {
+for (const item of latest.slice(0, 6)) {
   const date = element("time", dateFormat.format(new Date(item.date)));
   date.dateTime = item.date;
   get("#news-list").append(date, link(item));
 }
 
-for (const item of eventSchedule(events).filter(item => item.upcoming).slice(0, 5)) {
+for (const item of eventSchedule(events).filter(item => item.upcoming).slice(0, 6)) {
   get("#event-list").append(element("time", item.date), link(item), item.location || "");
 }
