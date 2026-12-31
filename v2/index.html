@@ -8,8 +8,9 @@
   <link rel="stylesheet" href="css/site.css">
   <script defer src="data/highlights.js"></script>
   <script defer src="data/news.js"></script>
-  <script defer src="data/events.js"></script>
-  <script defer src="js/home.js"></script>
+  <script defer src="data/events.js?v=4"></script>
+  <script defer src="js/calendar.js"></script>
+  <script defer src="js/home.js?v=3"></script>
 </head>
 <body>
 <script src="js/header.js"></script>
@@ -51,7 +52,7 @@
     <section>
       <h3>Upcoming events</h3>
       <div id="event-list"></div>
-      <p><a href="#archive" aria-haspopup="dialog">All events →</a></p>
+      <p><a href="events/index.html">All events →</a></p>
     </section>
 <section><h3>Contact</h3><div class="profile"><img src="images/michael-schatz.jpg" alt="Michael Schatz"><div><strong>Michael Schatz</strong><br>Bloomberg Distinguished Professor of Computer Science and Biology</div></div>
 <address>
@@ -68,9 +69,5 @@ Johns Hopkins University<br>Department of Computer Science<br>3400 N Charles St<
 </dl></address></section>
   </div>
 </aside>
-<dialog id="archive" aria-labelledby="archiveTitle">
-  <form method="dialog"><button aria-label="Close events" autofocus>×</button></form>
-  <h2 id="archiveTitle">All events</h2>
-</dialog>
 </body>
 </html>

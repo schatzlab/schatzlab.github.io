@@ -63,10 +63,3 @@ address strong{color:#103859}
 address a{display:inline;overflow-wrap:anywhere}
 address dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0}
 address dd{margin:0}
-#archive{width:min(730px,94vw);max-height:85vh;padding:clamp(18px,4vw,36px);border:0;border-radius:10px;color:inherit}
-#archive::backdrop{background:#06203db0}
-#archive form{float:right}
-#archive h3{font-size:24px;margin:24px 0 8px}
-#archive p{display:grid;grid-template-columns:155px 1fr;padding:10px 0;margin:0;border-top:1px solid #dae6eb;font-size:15px}
-#archive time{margin:3px 0;letter-spacing:.6px}
-@media(max-width:620px){#archive p{display:block}#archive time{margin-bottom:4px}}

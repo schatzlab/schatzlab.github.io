@@ -6,7 +6,7 @@ Open index.html in a browser or visit https://schatz-lab.org/v2/ after GitHub Pa
 
 - Edit the overview and contact details in index.html.
 - Add an entry in data/news.js with an ISO date. The five newest appear automatically. The All news link opens news/index.html, which groups the same list by year. For multiple links, supply links in reading order with text matching the title and a url for each.
-- Edit data/events.js in display order. Move completed events to a past year group. The homepage shows five upcoming events and the All events dialog uses every group.
+- Add meetings in data/events.js with start and optional inclusive end dates (YYYY-MM-DD). Use YYYY-MM for a month-only announcement. The archive sorts newest first. The homepage shows the nearest five meetings including ongoing events through their last day, or through the month for month-only entries. Both pages use the visitor’s local date.
 - Add a figure under images/highlights/ and copy an entry in data/highlights.js. Include a paper URL and descriptive alt text. Reorder entries to change the slides. The first entry opens by default.
 
 These lists use plain JavaScript with one object per item. Separate items with commas. Reload the page after editing.

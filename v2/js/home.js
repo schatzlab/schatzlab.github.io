@@ -43,23 +43,6 @@ for (const item of latest.slice(0, 5)) {
   get("#news-list").append(date, link(item));
 }
 
-for (const item of events["Upcoming events"].slice(0, 5)) {
+for (const item of eventSchedule(events).filter(item => item.upcoming).slice(0, 5)) {
   get("#event-list").append(element("time", item.date), link(item), item.location || "");
 }
-
-const archive = get("#archive");
-for (const [heading, entries] of Object.entries(events)) {
-  archive.append(element("h3", heading));
-  for (const item of entries) {
-    const row = document.createElement("p");
-    const details = document.createElement("span");
-    details.append(link(item));
-    if (item.location) details.append(document.createElement("br"), item.location);
-    row.append(element("time", item.date), details);
-    archive.append(row);
-  }
-}
-get('a[href="#archive"]').onclick = event => {
-  event.preventDefault();
-  archive.showModal();
-};

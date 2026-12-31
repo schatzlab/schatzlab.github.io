@@ -41,3 +41,11 @@ li span{max-width:92ch}
   .years small,.years button span{display:none}
   .years button{justify-content:center;padding:0;font-size:15px}
 }
+
+.event-date,.location{display:block;font-size:14px;color:#49657b}
+.event-date{font-weight:650;margin:3px 0}
+.location{margin-top:3px}
+@media(min-width:721px){.events li{grid-template-columns:clamp(176px,17vw,220px) 1fr}}
+@media(min-width:450px) and (max-width:720px){.events .archive-layout{grid-template-columns:94px minmax(0,1fr)}}
+.events .years button[aria-pressed]{font-size:15px}
+.events .years button:nth-of-type(4){margin-top:12px}
