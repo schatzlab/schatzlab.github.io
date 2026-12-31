@@ -10,7 +10,7 @@
 </header>
 <nav><div class="wrap">
     <a href="index.html">Home</a>
-    <a href="https://schatz-lab.org/research/">Research</a>
+    <a href="research/index.html">Research</a>
     <a href="teaching/index.html">Teaching</a>
     <a href="publications/index.html">Publications</a>
     <a href="people/index.html">People</a>
