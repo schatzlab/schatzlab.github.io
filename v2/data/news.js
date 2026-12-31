@@ -156,6 +156,11 @@ const news = [
     "url": "https://nph.onlinelibrary.wiley.com/doi/10.1002/ppp3.70140"
   },
   {
+    "date": "2025-11-25",
+    "title": "Congratulations to Dr. Bohan Ni for defending his Ph.D.!",
+    "url": "https://www.linkedin.com/in/bohan-genomics/"
+  },
+  {
     "date": "2025-11-17",
     "title": "Genomic Next-Token Predictors are In-Context Learners",
     "url": "https://arxiv.org/abs/2511.12797"
@@ -346,6 +351,11 @@ const news = [
     "url": "https://www.biorxiv.org/content/10.1101/2024.07.31.605654v1"
   },
   {
+    "date": "2024-07-15",
+    "title": "Congratulations to Dr. Katharine Jenike for defending her Ph.D.!",
+    "url": "https://www.linkedin.com/in/kmjenike/"
+  },
+  {
     "date": "2024-07-01",
     "title": "Interspecies regulatory landscapes and elements revealed by novel joint systematic integration of human and mouse blood cell epigenomes",
     "url": "https://genome.cshlp.org/content/early/2024/07/01/gr.277950.123.abstract"
@@ -369,6 +379,12 @@ const news = [
     "date": "2024-05-21",
     "title": "The Galaxy platform for accessible, reproducible, and collaborative data analyses: 2024 update",
     "url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkae410/7676834"
+  },
+  {
+    "date": "2024-05-17",
+    "title": "Congratulations to Dr. Margaret Starostik for defending her Ph.D.!",
+    "url": "",
+    "links": []
   },
   {
     "date": "2024-04-25",
@@ -489,6 +505,11 @@ const news = [
     "date": "2023-05-30",
     "title": "Multicentre genetic diversity study of carbapenem-resistant Enterobacterales: predominance of untypeable pUVA-like blaKPC bearing plasmids",
     "url": "https://academic.oup.com/jacamr/article/5/3/dlad061/7180147"
+  },
+  {
+    "date": "2023-05-19",
+    "title": "Congratulations to Dr. Samantha Zarate for defending her Ph.D.!",
+    "url": "https://www.linkedin.com/in/slzarate/"
   },
   {
     "date": "2023-04-04",
@@ -641,6 +662,16 @@ const news = [
     "url": "https://hub.jhu.edu/2022/03/31/johns-hopkins-scientists-first-complete-sequence-human-genome/"
   },
   {
+    "date": "2022-03-16",
+    "title": "Congratulations to Dr. Melanie Kirsche for defending her Ph.D.!",
+    "url": "https://www.linkedin.com/in/melanie-kirsche/"
+  },
+  {
+    "date": "2022-03-11",
+    "title": "Congratulations to Dr. Sam Kovaka for defending his Ph.D.!",
+    "url": "https://www.linkedin.com/in/sam-kovaka-92ba41100/"
+  },
+  {
     "date": "2022-03-07",
     "title": "Automated assembly of high-quality diploid human reference genomes",
     "url": "https://www.biorxiv.org/content/10.1101/2022.03.06.483034v1"
@@ -704,6 +735,11 @@ const news = [
     "date": "2021-10-20",
     "title": "Democratizing long-read genome assembly",
     "url": "https://www.sciencedirect.com/science/article/pii/S2405471221003781"
+  },
+  {
+    "date": "2021-10-14",
+    "title": "Congratulations to Dr. Michael Alonge for defending his Ph.D.!",
+    "url": "https://jscholarship.library.jhu.edu/handle/1774.2/66801"
   },
   {
     "date": "2021-09-22",
@@ -902,7 +938,7 @@ const news = [
   },
   {
     "date": "2020-12-03",
-    "title": "Congratulations to Dr. T. Rhyker Ranallo-Benavidez",
+    "title": "Congratulations to Dr. T. Rhyker Ranallo-Benavidez for defending his Ph.D.!",
     "url": "https://www.linkedin.com/in/trhykerranallobenavidez/"
   },
   {
@@ -1376,6 +1412,11 @@ const news = [
     "url": "https://github.com/schatzlab/presentations/blob/master/2017/2017.05.22.JIMB.PerfectGenomeSequencing.pdf"
   },
   {
+    "date": "2017-05-12",
+    "title": "Congratulations to Dr. Han Fang for defending his Ph.D.!",
+    "url": "https://hanfang.github.io/"
+  },
+  {
     "date": "2017-05-08",
     "title": "Recurrent noncoding regulatory mutations in pancreatic ductal adenocarcinoma",
     "url": "https://www.nature.com/ng/journal/vaop/ncurrent/full/ng.3861.html"
@@ -1414,6 +1455,11 @@ const news = [
     "date": "2017-01-26",
     "title": "LRSim: a Linked Reads Simulator generating insights for better genome partitioning",
     "url": "http://biorxiv.org/content/early/2017/01/26/103549"
+  },
+  {
+    "date": "2017-01-26",
+    "title": "Congratulations to Dr. Maria Nattestad for defending her Ph.D.!",
+    "url": "http://marianattestad.com/"
   },
   {
     "date": "2017-01-16",
@@ -1489,6 +1535,12 @@ const news = [
     "date": "2016-03-20",
     "title": "Preprint on Assemblytics: a web analytics tool for the detection of assembly-based variants",
     "url": "http://www.biorxiv.org/content/early/2016/03/20/044925"
+  },
+  {
+    "date": "2016-03-01",
+    "title": "Congratulations to Dr. Tyler Garvin for defending his Ph.D.!",
+    "url": "",
+    "links": []
   },
   {
     "date": "2016-02-12",
@@ -1612,6 +1664,11 @@ const news = [
     "date": "2015-08-31",
     "title": "Dual functions of Macpiwi1 in transposon silencing and stem cell maintenance in the flatworm Macrostomum lignano",
     "url": "http://rnajournal.cshlp.org/content/early/2015/08/31/rna.052456.115?top=1"
+  },
+  {
+    "date": "2015-08-11",
+    "title": "Congratulations to Dr. Hayan Lee for defending her Ph.D.!",
+    "url": "https://ir.stonybrook.edu/xmlui/handle/11401/77294"
   },
   {
     "date": "2015-07-07",
@@ -2370,5 +2427,11 @@ const news = [
     "date": "2010-07-01",
     "title": "Commentary on Cloud Computing published in Nature Biotechnology.",
     "url": "http://www.nature.com/nbt/journal/v28/n7/full/nbt0710-691.html"
+  },
+  {
+    "date": "2010-07-01",
+    "title": "Schatz Lab begins at CSHL",
+    "url": "",
+    "links": []
   }
 ];
