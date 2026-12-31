@@ -1,10 +1,15 @@
 const get = selector => document.querySelector(selector);
+const slides = [...highlights];
+for (let index = slides.length - 1; index > 1; index--) {
+  const swapIndex = 1 + Math.floor(Math.random() * index);
+  [slides[index], slides[swapIndex]] = [slides[swapIndex], slides[index]];
+}
 let current = 0;
 
 function showSlide(position) {
-  const total = highlights.length;
+  const total = slides.length;
   current = (position + total) % total;
-  const slide = highlights[current];
+  const slide = slides[current];
   get("#art").alt = slide.alt;
   get("#art").src = slide.image;
   get("#paper").href = slide.url;
@@ -17,7 +22,7 @@ function showSlide(position) {
   get("output").textContent = String(current + 1).padStart(2, "0") + " / " + total;
 }
 
-showSlide(Math.floor(Math.random() * highlights.length));
+showSlide(0);
 get(".controls button:first-of-type").onclick = () => showSlide(current - 1);
 get(".controls button:last-of-type").onclick = () => showSlide(current + 1);
 get("figure").onkeydown = event => {

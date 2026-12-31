@@ -5,7 +5,7 @@
   const container = document.createElement("div");
   container.innerHTML = `<header>
 <a class="artwork" id="panagram2" href="https://doi.org/10.64898/2026.10.21.760756" title="Panagram · Arabidopsis · Figure 2b" aria-label="Read the paper behind the banner"></a>
-<div class="wrap"><h1>Schatz Lab</h1><div>Genome Biology and Informatics</div>
+<div class="wrap"><h1>Schatz Lab</h1><div>Computational Biology and Genome Informatics</div>
 <p class="affiliation">Departments of Computer Science and Biology, <span>Johns Hopkins University</span></p></div>
 </header>
 <nav><div class="wrap">
