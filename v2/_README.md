@@ -4,6 +4,7 @@ Open index.html in a browser or visit https://schatz-lab.org/v2/ after GitHub Pa
 
 ## Routine edits
 
+- Edit data/people.js to update the directory. Add portrait files under images/people/ and set photo to the filename. Leave photo out for initials. The pi, members, staff and alumni arrays set the display order.
 - Edit the overview and contact details in index.html.
 - Add an entry in data/news.js with an ISO date. The five newest appear automatically. The All news link opens news/index.html, which groups the same list by year. For multiple links, supply links in reading order with text matching the title and a url for each.
 - Add meetings in data/events.js with start and optional inclusive end dates (YYYY-MM-DD). Use YYYY-MM for a month-only announcement. The archive sorts newest first. The homepage shows the nearest five meetings including ongoing events through their last day, or through the month for month-only entries. Both pages use the visitor’s local date.

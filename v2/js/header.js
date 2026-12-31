@@ -13,7 +13,7 @@
     <a href="https://schatz-lab.org/research/">Research</a>
     <a href="teaching/index.html">Teaching</a>
     <a href="https://schatz-lab.org/publications/">Publications</a>
-    <a href="https://schatz-lab.org/people/">People</a>
+    <a href="people/index.html">People</a>
     <a href="news/index.html">News</a>
     <a href="events/index.html">Events</a>
     <a href="https://schatz-lab.org/apply/">Join us ↗</a></div></nav>`;
