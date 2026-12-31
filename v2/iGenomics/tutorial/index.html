@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>iGenomics Alignment Tutorial | Schatz Lab</title>
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/igenomics.css">
+</head>
+<body>
+<script src="../../js/header.js"></script>
+<main class="wrap igenomics" id="top">
+  <h2>iGenomics Alignment Tutorial</h2>
+  <p class="igen-byline"><a href="https://github.com/stuckinaboot/">Aspyn Palatnick</a>, <a href="https://scholar.google.com/citations?user=Tc3N8g4AAAAJ&amp;hl=en">Bin Zhou</a>, <a href="https://publichealth.nyu.edu/faculty/elodie-ghedin">Elodie Ghedin</a> &amp; <a href="../../people/index.html#pi">Michael Schatz</a></p>
+  <div class="igen-nav" role="navigation" aria-label="iGenomics pages">
+    <a href="../index.html">Overview</a>
+    <a href="../tutorial/index.html" aria-current="page">Alignment tutorial</a>
+    <a href="../datatutorial/index.html">Data loading tutorial</a>
+    <a href="../analysis/index.html">Analysis</a>
+    <a href="../publications.html">Publications</a>
+  </div>
+  <p>iGenomics can be used to identify genetic mutations from raw DNA sequencing data. This tutorial walks through an analysis of simulated influenza sequencing data. Of course, the app cannot directly measure DNA sequences, so you will have to first isolate the DNA (or reverse transcribe the RNA) and sequence it using a DNA sequencer such as from <a href="http://www.illumina.com">Illumina</a>, <a href="http://www.lifetechnologies.com/us/en/home/brands/ion-torrent.html">Ion Torrent</a>, <a href="http://www.pacificbiosciences.com/">PacBio</a>, or <a href="https://www.nanoporetech.com/">Oxford Nanopore</a>.</p>
+  <p class="igen-note">This tutorial uses the original app screenshots and simulated data for research and education. The results are not a clinical diagnostic test.</p>
+  <div class="igen-steps">
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>0. Sequence your sample</h3><p>You will need to sequence your sample using one of the available DNA sequencers. Shown here is the MinION sequencer from Oxford Nanopore that connects to a laptop via USB. There are also petabytes of public data available in different archives around the world, including the <a href="http://www.ncbi.nlm.nih.gov/sra">NCBI Sequence Read Archive (SRA)</a>.</p></div>
+      <figure><a href="oxfordnanopore.jpg" aria-label="View full-size image"><img src="oxfordnanopore.jpg" alt="Sequence your sample" loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>1. Launch the app and press <i>Start</i> to begin.</h3></div>
+      <figure><a href="startscreen.jpeg" aria-label="View full-size image"><img src="startscreen.jpeg" alt="Launch the app and press Start to begin." loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>2. Select data.</h3><p>Select the reference genome, DNA sequences (reads), and, optionally, an important mutations file. Press <i>select file</i> in the reference section to get started.</p></div>
+      <figure><a href="select_data_empty.jpeg" aria-label="View full-size image"><img src="select_data_empty.jpeg" alt="Select data." loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>3. Choose data source</h3><p>Import new files from Dropbox, browse files you've already imported to iGenomics, or choose a default (simulated) file. For this example, we choose a simulated file.</p></div>
+      <figure><a href="select_data_options.jpeg" aria-label="View full-size image"><img src="select_data_options.jpeg" alt="Choose data source" loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>4. Select the reference genome.</h3><p>In this example, pick the H1N1 flu reference genome. For best performance, we recommend genome files less than 1Mbp.</p></div>
+      <figure><a href="select_data_ref.jpeg" aria-label="View full-size image"><img src="select_data_ref.jpeg" alt="Select the reference genome." loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>5. Select the DNA sequences (reads) to analyze.</h3><p>This can be a fastq file from any platform (Illumina, Ion Torrent, PacBio, Oxford Nanopore, etc). Here we will select simulated reads from the H1N1 flu strain. For best performance we recommend aligning at most 50Mbp of sequence data.</p></div>
+      <figure><a href="select_data_reads.jpeg" aria-label="View full-size image"><img src="select_data_reads.jpeg" alt="Select the DNA sequences (reads) to analyze." loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>6. Optionally select the known important mutations.</h3><p>In this example, we will load an important mutations file (mpl) containing the position of several SNPs relevant for flu antiviral treatments. If you do not have a predefined list of mutations, click next without selecting any files.</p></div>
+      <figure><a href="select_data_muts.jpeg" aria-label="View full-size image"><img src="select_data_muts.jpeg" alt="Optionally select the known important mutations." loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>7. Finish selecting data.</h3><p>At this point, if you've been following the example, your data selection page should look like the above. Next, press <i>Configure</i>.</p></div>
+      <figure><a href="select_data_filled.jpeg" aria-label="View full-size image"><img src="select_data_filled.jpeg" alt="Finish selecting data." loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>8. Select the parameters for mapping the reads.</h3><p>For these data, choose a max error rate of 0.25 and enable trimming with a value of 10, and trimming ref char as "!". This will trim off low quality bases at the ends of the read (below QV 10), and map the reads with 0.25 being the max allowed fraction of mutations (insertions/deletions/substitutions) relative to read length for an alignment to occur.</p></div>
+      <figure><a href="select_params.jpeg" aria-label="View full-size image"><img src="select_params.jpeg" alt="Select the parameters for mapping the reads." loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>9. The progress circle will show the percent of reads that have been processed.</h3><p>In this example, it will take 1 - 2 seconds to align the 5428 flu reads to the reference.</p></div>
+      <figure><a href="loading.PNG" aria-label="View full-size image"><img src="loading.PNG" alt="The progress circle will show the percent of reads that have been processed." loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>10. The next view is a menu of available analysis modes.</h3><p>Click the "Alignments" button to display the individual read alignments.</p></div>
+      <figure><a href="summary.jpeg" aria-label="View full-size image"><img src="summary.jpeg" alt="The next view is a menu of available analysis modes." loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step igen-wide">
+      <div class="igen-step-text"><h3>11. Alignment view</h3><p>This will display an IGV-like interface with the individual reads aligned to the reference. Use the slider at the bottom or drag your finger to explore.</p></div>
+      <figure><a href="alignmentview.png" aria-label="View full-size image"><img src="alignmentview.png" alt="Alignment view" loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step igen-wide">
+      <div class="igen-step-text"><h3>12. Semantic zooming</h3><p>Pinching the display will zoom out to show the coverage across the genome and highlight any positions with a mutation. In this simulated example, the reads provide good coverage across the H1N1 reference genome.</p></div>
+      <figure><a href="alignmentoverview.png" aria-label="View full-size image"><img src="alignmentoverview.png" alt="Semantic zooming" loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>13. Return to the summary screen</h3><p>Clicking the icon in the top left corner (three little horizontal bars) will return to the summary menu.</p></div>
+      <figure><a href="summary.jpeg" aria-label="View full-size image"><img src="summary.jpeg" alt="Return to the summary screen" loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>14. Display mapping statistics</h3><p>Swipe to the right to display the other menus. Here we see a summary of the mapping rate (100% of the reads mapped) and the number of identified mutations (122 SNPs). Use the mutation coverage slider to set the fraction of conflicting reads needed to identify a mutation.</p></div>
+      <figure><a href="summary_utilities.jpeg" aria-label="View full-size image"><img src="summary_utilities.jpeg" alt="Display mapping statistics" loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>15. Display the sequence picker</h3><p>Swipe again to the right to bring up the "sequence picker" which lets you jump to different sequences in the reference genome. In this example, this will jump the display to the different segments of the flu genome.</p></div>
+      <figure><a href="summary_segments.jpeg" aria-label="View full-size image"><img src="summary_segments.jpeg" alt="Display the sequence picker" loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>16. Display Mutation Status</h3><p>Swipe again to the right to display the status of the important mutations (see above). In this example, the example shows mutations associated with resistance to adamantanes and no mutations in the supplied list associated with resistance to neuraminidase inhibitors.</p></div>
+      <figure><a href="summary_impt_muts.jpeg" aria-label="View full-size image"><img src="summary_impt_muts.jpeg" alt="Display Mutation Status" loading="lazy"></a></figure>
+    </section>
+    <section class="igen-step">
+      <div class="igen-step-text"><h3>17. Export results</h3><p>Click the icon in the top left to bring up a menu to export the results via email, Dropbox, or other apps (Airdrop, Google Drive, etc.) by pressing <i>Share</i>. </p></div>
+      <figure><a href="summary_export.jpeg" aria-label="View full-size image"><img src="summary_export.jpeg" alt="Export results" loading="lazy"></a></figure>
+    </section>
+  </div>
+  <div class="igen-bottom"><a href="../index.html">← iGenomics overview</a><a href="../datatutorial/index.html">Data loading tutorial →</a></div>
+</main>
+</body>
+</html>

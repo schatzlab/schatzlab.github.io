@@ -1,0 +1,44 @@
+.igenomics{max-width:1100px;width:calc(100% - 2 * var(--gutter));margin:auto;padding:36px 0 50px}
+.igenomics h2{margin:0 0 10px}
+.igen-byline{margin:0 0 18px;color:#49657b;font-size:15px}
+.igen-nav{display:flex;flex-wrap:wrap;gap:4px 14px;border-top:1px solid #cadde6;border-bottom:1px solid #cadde6;margin:20px 0 28px;padding:8px 0}
+.igen-nav a{display:block;color:#103859;font-size:15px;padding:8px 10px;border-radius:4px}
+.igen-nav a[aria-current]{background:#e4f2f5;color:#006b78;box-shadow:inset 0 -2px #00858c}
+.igen-overview{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(220px,1fr);gap:clamp(24px,5vw,60px);align-items:start}
+.igen-overview .lead{margin-top:0}
+.igen-hero{padding:24px 0 0;background:#fff;text-align:center}
+.igen-hero img{display:block;margin:auto;max-width:90%;width:auto;height:auto;max-height:380px}
+.igen-hero figcaption{margin-top:20px;background:#eef6fa;padding:13px 18px;font-size:15px}
+.igen-button{display:inline-block;background:#006b78;color:#fff;border-radius:6px;padding:11px 18px;margin:8px 0 14px}
+.igen-button:hover{background:#005763}
+.igen-links{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin:8px 0}
+.igen-note{background:#eef6fa;border-left:3px solid #00858c;padding:12px 18px;font-size:15px}
+.igen-steps{margin-top:24px}
+.igen-step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;padding:26px clamp(16px,3vw,30px);border-top:1px solid #cadde6}
+.igen-step:nth-child(odd){background:#f0f6f9}
+.igen-step h3,.igen-downloads h3{font-size:25px;margin:0 0 12px}
+.igen-step p{margin:0}
+.igen-step figure{justify-self:center;box-shadow:none;background:#fff;width:fit-content;max-width:100%;padding:8px}
+.igen-step img{display:block;width:auto;max-width:100%;height:auto;max-height:450px;object-fit:contain}
+.igen-step a:has(>img){display:block;cursor:zoom-in}
+.igen-wide{grid-template-columns:1fr}
+.igen-wide figure{width:min(100%,780px)}
+.igen-wide img{width:100%;max-height:none}
+.igen-downloads{border:1px solid #cadde6;border-radius:6px;padding:20px;background:#eef6fa;margin:20px 0}
+.igen-downloads ul{margin:0;padding-left:22px;overflow-wrap:anywhere}
+.igen-downloads li{margin:7px 0}
+.igen-papers{padding:0;list-style:none;margin:0 0 30px}
+.igen-papers li{padding:14px 0;border-top:1px solid #cadde6}
+.igen-papers span{display:block;font-size:15px;color:#49657b;margin-top:4px}
+.igen-bottom{border-top:1px solid #cadde6;margin-top:24px;padding-top:20px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;font-size:15px}
+@media(max-width:700px){
+  .igenomics{padding:26px 0 35px}
+  .igen-overview,.igen-step{grid-template-columns:1fr}
+  .igen-step{padding:20px 14px}
+  .igen-step h3,.igen-downloads h3{font-size:23px}
+  .igen-step img{max-height:420px}
+  .igen-wide img{max-height:none}
+  .igen-links{grid-template-columns:1fr}
+  .igen-nav{gap:2px 4px}
+  .igen-nav a{font-size:14px;padding:8px}
+}
