@@ -1,4 +1,8 @@
-const schedule = eventSchedule(events).reverse();
+const orderedEvents = eventSchedule(events);
+const schedule = [
+  ...orderedEvents.filter(item => item.upcoming),
+  ...orderedEvents.filter(item => !item.upcoming).reverse()
+];
 
 renderArchive(schedule, item => {
   const year = item.start.slice(0, 4);

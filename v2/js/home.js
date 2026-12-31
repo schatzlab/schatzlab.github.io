@@ -15,7 +15,7 @@ function showSlide(position) {
   get("output").textContent = String(current + 1).padStart(2, "0") + " / " + total;
 }
 
-showSlide(0);
+showSlide(Math.floor(Math.random() * highlights.length));
 get(".controls button:first-of-type").onclick = () => showSlide(current - 1);
 get(".controls button:last-of-type").onclick = () => showSlide(current + 1);
 get("figure").onkeydown = event => {

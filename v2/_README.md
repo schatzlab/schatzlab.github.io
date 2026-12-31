@@ -8,8 +8,8 @@ Open index.html in a browser or visit https://schatz-lab.org/v2/ after GitHub Pa
 - Edit data/people.js to update the directory. Add portrait files under images/people/ and set photo to the filename. Leave photo out for initials. The pi, members, staff and alumni arrays set the display order.
 - Edit the overview and contact details in index.html.
 - Add an entry in data/news.js with an ISO date. The five newest appear automatically. The All news link opens news/index.html, which groups the same list by year. For multiple links, supply links in reading order with text matching the title and a url for each. Use paths beginning with ./ for links to other v2 pages (for example ./people/index.html), and keep archival resource URLs for material that has not been migrated.
-- Add meetings in data/events.js with start and optional inclusive end dates (YYYY-MM-DD). Use YYYY-MM for a month-only announcement. The archive sorts newest first. The homepage shows the nearest five meetings including ongoing events through their last day, or through the month for month-only entries. Both pages use the visitor’s local date.
-- Add a figure under images/highlights/ and copy an entry in data/highlights.js. Include a paper URL and descriptive alt text. Reorder entries to change the slides. The first entry opens by default.
+- Add meetings in data/events.js with start and optional inclusive end dates (YYYY-MM-DD). Use YYYY-MM for a month-only announcement. The archive shows upcoming meetings in chronological order, followed by past meetings from newest to oldest. The homepage shows the nearest five meetings including ongoing events through their last day, or through the month for month-only entries. Both pages use the visitor’s local date.
+- Add a figure under images/highlights/ and copy an entry in data/highlights.js. Include a paper URL and descriptive alt text. Reorder entries to change the slides. A random entry opens each time the homepage loads.
 
 These lists use plain JavaScript with one object per item. Separate items with commas. Reload the page after editing.
 
