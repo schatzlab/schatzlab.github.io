@@ -333,7 +333,7 @@ const news = [
   {
     "date": "2024-08-26",
     "title": "Welcome Nicole Brown to the lab!",
-    "url": "http://schatz-lab.org/people/"
+    "url": "./people/index.html"
   },
   {
     "date": "2024-08-07",
@@ -2110,7 +2110,7 @@ const news = [
   {
     "date": "2012-10-04",
     "title": "Answering the demands of digital genomics.",
-    "url": "https://schatz-lab.org/publications/"
+    "url": "./publications/index.html"
   },
   {
     "date": "2012-09-26",
@@ -2235,7 +2235,7 @@ const news = [
   {
     "date": "2011-12-24",
     "title": "Visualizing and assessing the quality of genome assemblies",
-    "url": "https://schatz-lab.org/publications/"
+    "url": "./publications/index.html"
   },
   {
     "date": "2011-12-12",
@@ -2250,7 +2250,7 @@ const news = [
   {
     "date": "2011-12-06",
     "title": "Genome Research paper on GAGE: A critical evaluation of genome assemblies and assembly algorithms.",
-    "url": "https://schatz-lab.org/publications/"
+    "url": "./publications/index.html"
   },
   {
     "date": "2011-12-01",
@@ -2260,12 +2260,12 @@ const news = [
   {
     "date": "2011-11-28",
     "title": "PNAS paper on the sea squirt microbiome and the cancer-fighting agents in creates",
-    "url": "https://schatz-lab.org/publications/"
+    "url": "./publications/index.html"
   },
   {
     "date": "2011-10-28",
     "title": "Giuseppe Narzisi joins the lab",
-    "url": "https://schatz-lab.org/people/"
+    "url": "./people/index.html"
   },
   {
     "date": "2011-10-24",
@@ -2286,7 +2286,7 @@ const news = [
   {
     "date": "2011-09-16",
     "title": "Assemblathon 1 paper published in Genome Research",
-    "url": "https://schatz-lab.org/publications/"
+    "url": "./publications/index.html"
   },
   {
     "date": "2011-09-12",
@@ -2306,7 +2306,7 @@ const news = [
   {
     "date": "2011-07-26",
     "title": "New paper on the comparative genomics of the deadly plant pathogen Xanthomonas",
-    "url": "https://schatz-lab.org/publications/"
+    "url": "./publications/index.html"
   },
   {
     "date": "2011-07-15",
@@ -2326,7 +2326,7 @@ const news = [
   {
     "date": "2011-06-19",
     "title": "New Paper Published on Genome Indexing with MapReduce",
-    "url": "https://schatz-lab.org/publications/"
+    "url": "./publications/index.html"
   },
   {
     "date": "2011-06-08",
@@ -2351,7 +2351,7 @@ const news = [
   {
     "date": "2011-04-12",
     "title": "Computational Postdoc position posted",
-    "url": "http://schatzlab.cshl.edu/apply/"
+    "url": "./apply/index.html"
   },
   {
     "date": "2011-02-11",
@@ -2435,3 +2435,12 @@ const news = [
     "links": []
   }
 ];
+
+// Resolve v2 page links relative to the data file, even when reused by nested pages.
+const newsSiteRoot = new URL("../", document.currentScript.src);
+for (const item of news) {
+  if (item.url.startsWith("./")) item.url = new URL(item.url, newsSiteRoot).href;
+  for (const link of item.links || []) {
+    if (link.url.startsWith("./")) link.url = new URL(link.url, newsSiteRoot).href;
+  }
+}
