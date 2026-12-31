@@ -15,6 +15,12 @@ function headline(item) {
     remaining = remaining.slice(start + link.text.length);
   }
   span.append(remaining);
+  if (item.source) {
+    const source = document.createElement("span");
+    source.className = "news-source";
+    source.textContent = item.source;
+    span.append(source);
+  }
   return span;
 }
 

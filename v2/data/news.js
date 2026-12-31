@@ -1274,12 +1274,14 @@ const news = [
   {
     "date": "2018-07-11",
     "title": "Tallying a cancer’s vast array of genetic changes",
-    "url": "https://www.nature.com/articles/d41586-018-05670-4"
+    "url": "https://www.nature.com/articles/d41586-018-05670-4",
+    "source": "Research Highlight at Nature"
   },
   {
     "date": "2018-07-11",
     "title": "Massive genome havoc in breast cancer is revealed",
-    "url": "https://www.cshl.edu/massive-genome-havoc-in-breast-cancer-is-revealed/"
+    "url": "https://www.cshl.edu/massive-genome-havoc-in-breast-cancer-is-revealed/",
+    "source": "Article by Peter Tarr at CSHL"
   },
   {
     "date": "2018-07-06",
@@ -1309,7 +1311,8 @@ const news = [
   {
     "date": "2018-05-01",
     "title": "New Tools Highlight Long-Read Sequencing Platforms' Ability to Call Structural Variants @ GenomeWeb",
-    "url": "https://www.genomeweb.com/sequencing/new-tools-highlight-long-read-sequencing-platforms-ability-call-structural-variants"
+    "url": "https://www.genomeweb.com/sequencing/new-tools-highlight-long-read-sequencing-platforms-ability-call-structural-variants",
+    "source": "Article by Monica Heger for GenomeWeb"
   },
   {
     "date": "2018-05-01",
@@ -1344,7 +1347,8 @@ const news = [
   {
     "date": "2018-02-26",
     "title": "New method can more precisely determine when a cell has ‘cashed’ RNA ‘checks’ written by active genes",
-    "url": "https://www.cshl.edu/new-method-can-precisely-determine-cell-cashed-rna-checks-written-active-genes/"
+    "url": "https://www.cshl.edu/new-method-can-precisely-determine-cell-cashed-rna-checks-written-active-genes/",
+    "source": "Article by Peter Tarr at CSHL"
   },
   {
     "date": "2018-01-17",
@@ -1385,6 +1389,12 @@ const news = [
     "date": "2017-07-28",
     "title": "Accurate detection of complex structural variations using single molecule sequencing",
     "url": "http://www.biorxiv.org/content/early/2017/07/28/169557"
+  },
+  {
+    "date": "2017-07-20",
+    "title": "China's Direct Genomics Demonstrates Single-Molecule Sequencing of E. Coli",
+    "url": "https://www.genomeweb.com/sequencing/chinas-direct-genomics-demonstrates-single-molecule-sequencing-e-coli?utm_source=Sailthru&utm_medium=email&utm_campaign=GW%20Seq%20Fri%202017-07-21&utm_term=Sequencing%20Bulletin",
+    "source": "Article by Monica Heger for GenomeWeb"
   },
   {
     "date": "2017-07-19",
@@ -1430,6 +1440,12 @@ const news = [
     "date": "2017-03-31",
     "title": "Nanopore sequencing meets epigenetics",
     "url": "http://www.nature.com/nmeth/journal/v14/n4/full/nmeth.4240.html"
+  },
+  {
+    "date": "2017-03-29",
+    "title": "The Game-Changing Technique That Cracked the Zika-Mosquito Genome",
+    "url": "https://www.theatlantic.com/science/archive/2017/03/the-game-changing-technique-that-cracked-the-zika-mosquito-genome/521190/",
+    "source": "Article by Ed Yong for The Atlantic"
   },
   {
     "date": "2017-03-01",
@@ -1502,6 +1518,12 @@ const news = [
     "url": "http://dnaresearch.oxfordjournals.org/cgi/content/full/dsw022?ijkey=dUGUjXfyDPK8Z9y&keytype=ref"
   },
   {
+    "date": "2016-06-21",
+    "title": "Bloomberg gift lures star professors to Johns Hopkins",
+    "url": "http://www.baltimoresun.com/health/bs-hs-hopkins-bloomberg-professors-20160621-story.html",
+    "source": "Article by Scott Dance for The Baltimore Sun"
+  },
+  {
     "date": "2016-06-17",
     "title": "Assemblytics: a web analytics tool for the detection of variants from an assembly",
     "url": "http://bioinformatics.oxfordjournals.org/content/early/2016/06/16/bioinformatics.btw369.short"
@@ -1519,7 +1541,8 @@ const news = [
   {
     "date": "2016-05-26",
     "title": "Computational biologist Michael Schatz named 21st Bloomberg Professor at Johns Hopkins",
-    "url": "http://hub.jhu.edu/2016/05/26/michael-schatz-bloomberg-distinguished-professor"
+    "url": "http://hub.jhu.edu/2016/05/26/michael-schatz-bloomberg-distinguished-professor",
+    "source": "Article by Julie Messersmith in JHU HUB"
   },
   {
     "date": "2016-04-22",
@@ -1569,7 +1592,8 @@ const news = [
   {
     "date": "2016-01-28",
     "title": "Frontiers of Sequencing: Putting Long Reads and Graph Assemblies to Work",
-    "url": "http://mendelspod.com/podcasts/frontiers-sequencing-putting-long-reads-and-graph-assemblies-work/"
+    "url": "http://mendelspod.com/podcasts/frontiers-sequencing-putting-long-reads-and-graph-assemblies-work/",
+    "source": "Interview by Theral Timpson for MendelsPod"
   },
   {
     "date": "2016-01-12",
@@ -1609,6 +1633,12 @@ const news = [
     "date": "2015-11-02",
     "title": "The pineapple genome and the evolution of CAM photosynthesis",
     "url": "http://www.nature.com/ng/journal/vaop/ncurrent/full/ng.3435.html"
+  },
+  {
+    "date": "2015-10-26",
+    "title": "How do genome sequencing centers store such huge amounts of data",
+    "url": "http://www.technologyreview.com/readerquestions/542806/how-do-genome-sequencing-centers-store-such-huge-amounts-of-data/",
+    "source": "Article by Glenn Fleishman in MIT Technology Review"
   },
   {
     "date": "2015-10-23",
@@ -1671,6 +1701,18 @@ const news = [
     "url": "https://ir.stonybrook.edu/xmlui/handle/11401/77294"
   },
   {
+    "date": "2015-07-15",
+    "title": "Enormous quantities may soon be called ‘genomical’",
+    "url": "https://www.sciencenews.org/article/enormous-quantities-may-soon-be-called-%E2%80%98genomical%E2%80%99",
+    "source": "Article by Tina Hesmay Saey in Science News"
+  },
+  {
+    "date": "2015-07-09",
+    "title": "Genetic data will take up more space than youtube in 10 years",
+    "url": "http://www.popsci.com/we-could-have-40-exabytes-genetic-data-next-decade",
+    "source": "Article by Alexandra Ossola in Popular Science"
+  },
+  {
     "date": "2015-07-07",
     "title": "Big Data: Astronomical or Genomical? [Press Release]",
     "url": "http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002195",
@@ -1686,9 +1728,22 @@ const news = [
     ]
   },
   {
+    "date": "2015-07-07",
+    "title": "Genome researchers raise alarm over big data",
+    "url": "http://www.nature.com/news/genome-researchers-raise-alarm-over-big-data-1.17912",
+    "source": "Article by Erika Check Hayden in Nature"
+  },
+  {
+    "date": "2015-07-07",
+    "title": "Sequencing the genome creates so much data we don’t know what to do with it",
+    "url": "https://www.washingtonpost.com/news/speaking-of-science/wp/2015/07/07/sequencing-the-genome-creates-so-much-data-we-dont-know-what-to-do-with-it/",
+    "source": "Article by Robert Gebelhoff in The Washington Post"
+  },
+  {
     "date": "2015-06-03",
     "title": "Rebooting the human genome in the MIT Tech Review",
-    "url": "http://www.technologyreview.com/news/537916/rebooting-the-human-genome/"
+    "url": "http://www.technologyreview.com/news/537916/rebooting-the-human-genome/",
+    "source": "Article by Antonio Regalado in MIT Technology Review"
   },
   {
     "date": "2015-06-02",
@@ -1698,7 +1753,8 @@ const news = [
   {
     "date": "2015-05-05",
     "title": "Pint-sized DNA sequencer impresses first users",
-    "url": "http://www.nature.com/news/pint-sized-dna-sequencer-impresses-first-users-1.17483"
+    "url": "http://www.nature.com/news/pint-sized-dna-sequencer-impresses-first-users-1.17483",
+    "source": "Article by Erika Check Hayden in Nature"
   },
   {
     "date": "2015-03-12",
@@ -1728,7 +1784,8 @@ const news = [
   {
     "date": "2015-01-14",
     "title": "CSHL Scientists Sequence Yeast Genome with Oxford Nanopore MinIon",
-    "url": "https://www.genomeweb.com/sequencing-technology/cshl-scientists-sequence-yeast-genome-oxford-nanopore-minion"
+    "url": "https://www.genomeweb.com/sequencing-technology/cshl-scientists-sequence-yeast-genome-oxford-nanopore-minion",
+    "source": "Article by Andrea Anderson in Genome Web"
   },
   {
     "date": "2015-01-13",
@@ -1773,7 +1830,8 @@ const news = [
   {
     "date": "2014-09-10",
     "title": "New algorithm detects DNA insertions and deletions",
-    "url": "http://sfari.org/news-and-opinion/toolbox/2014/new-algorithm-detects-dna-insertions-and-deletions"
+    "url": "http://sfari.org/news-and-opinion/toolbox/2014/new-algorithm-detects-dna-insertions-and-deletions",
+    "source": "Article by Kate Yandell in SFARI News"
   },
   {
     "date": "2014-08-17",
@@ -1863,7 +1921,8 @@ const news = [
   {
     "date": "2014-01-15",
     "title": "Is the $1000 genome for real?",
-    "url": "http://www.nature.com/news/is-the-1-000-genome-for-real-1.14530"
+    "url": "http://www.nature.com/news/is-the-1-000-genome-for-real-1.14530",
+    "source": "Article by Erika Check Hayden in Nature"
   },
   {
     "date": "2014-01-14",
@@ -1913,12 +1972,14 @@ const news = [
         "text": "@Wired",
         "url": "http://www.wired.com/wiredscience/2013/10/big-data-biology/?cid=co13015454"
       }
-    ]
+    ],
+    "source": "Article by Emily Singer in Quanta . Also in Wired"
   },
   {
     "date": "2013-10-08",
     "title": "Transcriptome Assembly, No Reference Required!",
-    "url": "http://bit.ly/1fYifQW"
+    "url": "http://bit.ly/1fYifQW",
+    "source": "Article by Jeffrey Perkel in Biocompare"
   },
   {
     "date": "2013-10-03",
@@ -1975,7 +2036,14 @@ const news = [
   {
     "date": "2013-05-29",
     "title": "Genomics puzzles and prizes",
-    "url": "http://www.nature.com/news/tepid-showing-for-genomics-x-prize-1.13081"
+    "url": "http://www.nature.com/news/tepid-showing-for-genomics-x-prize-1.13081",
+    "source": "Article by Erika Check Hayden in Nature"
+  },
+  {
+    "date": "2013-05-29",
+    "title": "Overtaken by events",
+    "url": "http://www.nature.com/news/overtaken-by-events-1.13071",
+    "source": "Article by Erika Check Hayden in Nature"
   },
   {
     "date": "2013-05-10",
@@ -2020,12 +2088,14 @@ const news = [
   {
     "date": "2013-04-05",
     "title": "Companies 'going long' generate sequencing buzz at Marco Island",
-    "url": "http://bit.ly/XifJKi"
+    "url": "http://bit.ly/XifJKi",
+    "source": "Article by Michael Eisenstein in Nature Biotechnology"
   },
   {
     "date": "2013-03-27",
     "title": "Selling your most personal item: You",
-    "url": "http://www.wired.com/business/2013/03/miinome-genetic-marketplace/"
+    "url": "http://www.wired.com/business/2013/03/miinome-genetic-marketplace/",
+    "source": "Article by Daniela Hernandez in Wired Business"
   },
   {
     "date": "2013-03-18",
@@ -2045,12 +2115,14 @@ const news = [
   {
     "date": "2013-02-20",
     "title": "Wired magazine on big data challenges in genomics",
-    "url": "http://www.wired.com/wiredenterprise/2013/02/genetic-data-glut"
+    "url": "http://www.wired.com/wiredenterprise/2013/02/genetic-data-glut",
+    "source": "Article by Daniela Hernandez in Wired Business"
   },
   {
     "date": "2013-02-19",
     "title": "Gene sequencing leaves the laboratory",
-    "url": "http://www.nature.com/news/gene-sequencing-leaves-the-laboratory-1.12454"
+    "url": "http://www.nature.com/news/gene-sequencing-leaves-the-laboratory-1.12454",
+    "source": "Article by Erika Check Hayden in Nature"
   },
   {
     "date": "2013-02-06",
@@ -2060,7 +2132,8 @@ const news = [
   {
     "date": "2013-02-02",
     "title": "Schatz comments on using Knome for genomics in the NY Times",
-    "url": "http://www.nytimes.com/2013/02/03/business/knomes-new-machine-to-aid-labs-in-genomic-analysis.html?_r=0"
+    "url": "http://www.nytimes.com/2013/02/03/business/knomes-new-machine-to-aid-labs-in-genomic-analysis.html?_r=0",
+    "source": "Article by Anne Eisenberg in NY Times"
   },
   {
     "date": "2013-01-08",
@@ -2080,7 +2153,8 @@ const news = [
         "text": "CSHL Harbor Transcript",
         "url": "http://www.cshl.edu/images/stories/news_features/harbor_transcript/HT_Issue1_2012/Winter2012.pdf"
       }
-    ]
+    ],
+    "source": "Article by Edward Brydon in the CSHL Transcript"
   },
   {
     "date": "2012-12-04",
@@ -2096,6 +2170,18 @@ const news = [
     "date": "2012-11-22",
     "title": "Human Genetics and Plant Genomics: The long and the short of it.",
     "url": "https://schatz-lab.org/presentations/"
+  },
+  {
+    "date": "2012-11-13",
+    "title": "PacBio's XL Chemistry Increases Read Lengths and Throughput",
+    "url": "http://www.genomeweb.com/sequencing/pacbios-xl-chemistry-increases-read-lengths-and-throughput-cshl-tests-tech-rice",
+    "source": "Article by Monica Heger in GenomeWeb"
+  },
+  {
+    "date": "2012-11-08",
+    "title": "The battle for sequencing supremacy",
+    "url": "http://www.nature.com/nbt/journal/v30/n11/full/nbt.2412.html?goback=.gde_4167367_member_212620740",
+    "source": "Article by Michael Eisenstein in Nature Biotechnology"
   },
   {
     "date": "2012-11-06",
@@ -2153,6 +2239,12 @@ const news = [
     "url": "http://bit.ly/KNrQZE"
   },
   {
+    "date": "2012-05-01",
+    "title": "Solving the genomic jigsaw puzzle",
+    "url": "http://scienceline.org/2012/05/solving-the-genomic-jigsaw-puzzle/",
+    "source": "Article by Kate Yandell in ScienceLine"
+  },
+  {
     "date": "2012-04-27",
     "title": "Current challenges in de novo plant genome sequencing and assembly",
     "url": "http://bit.ly/Ihdvna"
@@ -2180,17 +2272,20 @@ const news = [
   {
     "date": "2012-03-27",
     "title": "De novo genome assembly: what every biologist should know",
-    "url": "http://bit.ly/GYQGpH"
+    "url": "http://bit.ly/GYQGpH",
+    "source": "Article by Monya Baker in Nature Methods"
   },
   {
     "date": "2012-03-27",
     "title": "Meeting report from AGBT",
-    "url": "http://genomebiology.com/2012/13/3/314"
+    "url": "http://genomebiology.com/2012/13/3/314",
+    "source": "Meeting Report by Chris Mason and Oliver Elemento on AGBT 2012"
   },
   {
     "date": "2012-02-18",
     "title": "DNA in the Cloud at Big Think",
-    "url": "http://bigthink.com/ideas/42450"
+    "url": "http://bigthink.com/ideas/42450",
+    "source": "Article and interview by Megan Erickson on Big Think"
   },
   {
     "date": "2012-02-17",
@@ -2210,7 +2305,8 @@ const news = [
   {
     "date": "2012-01-24",
     "title": "The DNA Storage Saga",
-    "url": "http://www.genomeweb.com/informatics/storage-saga"
+    "url": "http://www.genomeweb.com/informatics/storage-saga",
+    "source": "Article by Matthew Dublin in Genome Technology"
   },
   {
     "date": "2012-01-15",
@@ -2225,7 +2321,8 @@ const news = [
         "text": "(GenomeWeb report)",
         "url": "http://www.genomeweb.com/sequencing/cshl-led-team-develops-de-novo-genome-assembly-method-error-corrected-pacbio-rea"
       }
-    ]
+    ],
+    "source": "Article by Andrea Anderson in GenomeWeb's InSequence"
   },
   {
     "date": "2011-12-27",
@@ -2255,7 +2352,8 @@ const news = [
   {
     "date": "2011-12-01",
     "title": "Schatz, McCombie interviewed by NY Times on the DNA Data Deluge",
-    "url": "http://www.nytimes.com/2011/12/01/business/dna-sequencing-caught-in-deluge-of-data.html?pagewanted=1&hp"
+    "url": "http://www.nytimes.com/2011/12/01/business/dna-sequencing-caught-in-deluge-of-data.html?pagewanted=1&hp",
+    "source": "Article by Andrew Pollack in the NY Times"
   },
   {
     "date": "2011-11-28",
@@ -2270,7 +2368,8 @@ const news = [
   {
     "date": "2011-10-24",
     "title": "Meeting report from Beyond the Genome",
-    "url": "http://genomebiology.com/2011/12/10/308"
+    "url": "http://genomebiology.com/2011/12/10/308",
+    "source": "Meeting report by David Kristensen on Beyond the Genome"
   },
   {
     "date": "2011-10-04",
@@ -2356,7 +2455,8 @@ const news = [
   {
     "date": "2011-02-11",
     "title": "Will Computers Crash Genomics?",
-    "url": "http://www.sciencemag.org/content/331/6018/666.short"
+    "url": "http://www.sciencemag.org/content/331/6018/666.short",
+    "source": "Article by Elizabeth Pennisi in Science Magazine Special Issue on Data"
   },
   {
     "date": "2010-12-21",
@@ -2371,12 +2471,14 @@ const news = [
   {
     "date": "2010-12-09",
     "title": "Report on the Beyond the Genome Conference",
-    "url": "http://blogs.openaccesscentral.com/blogs/bmcblog/entry/beyond_the_genome_and_into1?utm_source=twitterfeed&utm_medium=twitter"
+    "url": "http://blogs.openaccesscentral.com/blogs/bmcblog/entry/beyond_the_genome_and_into1?utm_source=twitterfeed&utm_medium=twitter",
+    "source": "Article by Elisabeth Glaskell in BMC Blog"
   },
   {
     "date": "2010-12-01",
     "title": "Schatz selected as a Young Investigator of the Year",
-    "url": "http://www.genomeweb.com/node/956709/"
+    "url": "http://www.genomeweb.com/node/956709/",
+    "source": "Article by Tracy Vence in Genome Technology"
   },
   {
     "date": "2010-11-29",
@@ -2396,7 +2498,8 @@ const news = [
         "text": "Part 2",
         "url": "http://www.cloudera.com/blog/2010/11/do-the-schimmy-efficient-large-scale-graph-analysis-with-hadoop-part-2/"
       }
-    ]
+    ],
+    "source": "Guest article with Jimmy Lin on Schimmy in the Cloudera Hadoop & Big Data Blog"
   },
   {
     "date": "2010-10-29",
@@ -2433,6 +2536,44 @@ const news = [
     "title": "Schatz Lab begins at CSHL",
     "url": "",
     "links": []
+  },
+  {
+    "date": "2010-06-29",
+    "title": "Next-generation sequencing: adjusting to data overload",
+    "url": "http://www.nature.com/nmeth/journal/v7/n7/full/nmeth0710-495.html",
+    "source": "Article by Monya Baker in Nature Methods"
+  },
+  {
+    "date": "2009-12-08",
+    "title": "Bioinformatics: SNPs while you wait",
+    "url": "http://www.nature.com/nrg/journal/vaop/ncurrent/full/nrg2726.html",
+    "source": "Research Highlight by Tanita Casci on Crossbow in Nature Reviews Genetics"
+  },
+  {
+    "date": "2009-10-15",
+    "title": "Analyzing Human Genomes with Hadoop",
+    "url": "http://www.cloudera.com/blog/2009/10/15/analyzing-human-genomes-with-hadoop/",
+    "source": "Guest article on Crossbow in the Cloudera Hadoop & Big Data Blog"
+  },
+  {
+    "date": "2009-09-01",
+    "title": "Bioinformatics, Genomes, EC2, and Hadoop",
+    "url": "http://aws.typepad.com/aws/2009/09/bioinformatics-genomes-ec2-and-hadoop.html",
+    "source": "Article by Jeff Barr and Deepak Singh for the Amazon Web Services Blog",
+    "label": "Sept"
+  },
+  {
+    "date": "2009-04-01",
+    "title": "GPUs: Here to Stay",
+    "url": "http://www.genomeweb.com/gpus-here-stay",
+    "source": "Article by Matthew Dublin in Genome Technology",
+    "label": "April"
+  },
+  {
+    "date": "2007-12-21",
+    "title": "UMD Team Creates GPU-Enabled Version of MUMmer to Tackle Next-Gen Sequence Data",
+    "url": "http://genomeweb.advomatic.com/informatics/umd-team-creates-gpu-enabled-version-mummer-tackle-next-gen-sequence-data",
+    "source": "Article by Bernadette Toner for GenomeWeb"
   }
 ];
 

@@ -15,3 +15,9 @@
   .course-heading h3{font-size:26px}
   .course-links a{padding:9px 12px}
 }
+
+.lecture-list{list-style:none;margin:0 0 20px;padding:0;max-width:98ch}
+.lecture-list li{border-top:1px solid #dae6eb;padding:12px 0}
+.lecture-list li p{margin:3px 0 0;font-size:16px;color:#49657b}
+.archive-unavailable{font-weight:550;color:#49657b}
+.archive-back{font-size:15px}

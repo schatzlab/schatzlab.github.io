@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>SKBR3 | Schatz Lab</title>
+  <link rel="stylesheet" href="../../css/site.css">
+  <link rel="stylesheet" href="../../css/project.css">
+</head>
+<body>
+<script src="../../js/header.js"></script>
+<main class="wrap project" id="top">
+  <p class="project-nav"><a href="../index.html">← Publications</a> · <a href="../../research/index.html#human">Human genetics and disease</a></p>
+  <h2>Complex rearrangements and oncogene amplifications revealed by long-read DNA and RNA sequencing of the SKBR3 breast cancer cell line</h2>
+  <p class="project-byline">Maria Nattestad, Sara Goodwin, Karen Ng, Timour Baslan, Fritz J. Sedlazeck, Philipp Rescheneder, Tyler Garvin, Han Fang, James Gurtowski, Elizabeth Hutton, Elizabeth Tseng, Chen-Shan Chin, Timothy Beck, Yogi Sundaravadanam, Melissa Kramer, Eric Antoniou, John D. McPherson, James Hicks, William Richard McCombie, Michael C. Schatz</p>
+  <div class="project-overview">
+    <p>The SK-BR-3 cell line is one of the most important models for HER2+ breast cancers, which affect one in five breast cancer patients. SK-BR-3 is known to be highly rearranged although much of the variation is in complex and repetitive regions that may be underreported. Addressing this, we sequenced SK-BR-3 using long-read single molecule sequencing from Pacific Biosciences, and develop one of the most detailed maps of structural variations (SVs) in a cancer genome available with nearly 20,000 variants present, most of which were missed by prior efforts. Surrounding the important HER2 locus, we discover a complex sequence of nested duplications and translocations, suggesting a punctuated progression. Full-length transcriptome sequencing further revealed several novel gene fusions within the nested genomic variants. Combining long-read genome and transcriptome sequencing enables an in-depth analysis of how SVs disrupt the transcriptome and sheds new light on the complexity of cancer progression.</p>
+    <figure><a href="skbr3.png"><img src="skbr3.png" alt="Structural variation in the SKBR3 breast cancer genome"></a></figure>
+  </div>
+  <p class="project-note"><strong>Data availability note:</strong> The original CSHL Labshare processed-data links are retained for reference. They returned HTTP 404 when checked during migration. See the raw sequencing data accessions below.</p>
+  <section>
+    <h3>Analysis Manuscripts</h3>
+    <ul>
+      <li><a href="https://doi.org/10.1101/gr.231100.117">Complex rearrangements and oncogene amplifications revealed by long-read DNA and RNA sequencing of a breast cancer cell line</a><br>
+        Nattestad et al. (2018) <i>Genome Research</i>. doi: 10.1101/gr.231100.117</li>
+      <li><a href="https://doi.org/10.1101/174938">Complex rearrangements and oncogene amplifications revealed by long-read DNA and RNA sequencing of a breast cancer cell line</a><br>
+  Nattestad et al. (2017) bioRxiv. doi: https://doi.org/10.1101/174938</li>
+      <li><a href="http://www.biorxiv.org/content/early/2017/07/28/169557">Accurate detection of complex structural variations using single molecule sequencing</a><br>
+  Sedlazeck, Rescheneder et al (2017) bioRxiv. doi: https://doi.org/10.1101/169557</li>
+      <li><a href="http://www.biorxiv.org/content/early/2016/11/15/087981">SplitThreader: Exploration and analysis of rearrangements in cancer genomes</a><br>
+  Nattestad et al (2016) bioRxiv. doi: https://doi.org/10.1101/087981</li>
+      <li><a href="http://www.biorxiv.org/content/early/2016/10/20/082123">Ribbon: Visualizing complex genome alignments and structural variation</a><br>
+  Nattestad et al (2016) bioRxiv. doi: https://doi.org/10.1101/082123</li>
+    </ul>
+  </section>
+  <section>
+    <h3>Raw Reads</h3>
+    <ul>
+      <li>Raw PacBio and Illumina reads are available in the NCBI SRA under BioProject <a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA476239/">PRJNA476239</a></li>
+    </ul>
+  </section>
+  <section>
+    <h3>PacBio-based Analysis</h3>
+    <ul>
+      <li>Reads aligned with NGMLR:<br>
+  <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/reads_lr_skbr3.fa_ngmlr-0.2.3_mapped.bam">reads_lr_skbr3.fa_ngmlr-0.2.3_mapped.bam</a></li>
+      <li>Variants discovered with Sniffles:<br>
+  <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/reads_lr_skbr3.fa_ngmlr-0.2.3_mapped.bam.sniffles1kb_auto_l8_s5_noalt.vcf.gz">reads_lr_skbr3.fa_ngmlr-0.2.3_mapped.bam.sniffles1kb_auto_l8_s5_noalt.vcf.gz</a></li>
+      <li>SplitThreader analysis of Copy number variants + long range Sniffles variants:<br>
+  <a href="http://splitthreader.com/vis.php?code=example1&amp;nickname=SK_BR_3_breast_cancer_cell_line____PacBio_sequencing">http://splitthreader.com</a></li>
+      <li>Ribbon display of SKBR3 structural variations:<br>
+  <a href="http://genomeribbon.com/?perma=E_PacBio_SKBR3_TRA_chr16_to_chr19_(5MB)">http://genomeribbon.com</a></li>
+      <li>FALCON assembly of PacBio reads:<br>
+  <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/skbr3.falcon.pa_ctg.fa.gz">skbr3.falcon.pa_ctg.fa.gz</a></li>
+      <li>Assemblytics analysis of FALCON assembly:<br>
+  <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/SKBR3_PacBio_Falcon_Assembly.Assemblytics_structural_variants.bed.gz">SKBR3_PacBio_Falcon_Assembly.Assemblytics_structural_variants.bed.gz</a></li>
+    </ul>
+  </section>
+  <section>
+    <h3>Illumina-based Analysis</h3>
+    <ul>
+      <li>Illumina PE550 reads aligned with BWA-MEM:<br>
+    <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/SKBR3_550bp_pcrFREE_S1_L001_AND_L002_R1_001.101bp.bwamem.ill.mapped.sort.bam">SKBR3_550bp_pcrFREE_S1_L001_AND_L002_R1_001.101bp.bwamem.ill.mapped.sort.bam</a></li>
+      <li>Delly SVs:<br>
+    <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/SKBR3_550bp_pcrFREE_S1_L001_AND_L002_R1_001.101bp.bwamem.ill.mapped.sort.bam.delly_noalt.vcf.gz">SKBR3_550bp_pcrFREE_S1_L001_AND_L002_R1_001.101bp.bwamem.ill.mapped.sort.bam.delly_noalt.vcf.gz</a></li>
+      <li>Lumpy SVs:<br>
+    <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/SKBR3_550bp_pcrFREE_S1_L001_AND_L002_R1_001.101bp.bwamem.ill.mapped.sort.bam.lumpy_noalt.vcf.gz">SKBR3_550bp_pcrFREE_S1_L001_AND_L002_R1_001.101bp.bwamem.ill.mapped.sort.bam.lumpy_noalt.vcf.gz</a></li>
+      <li>Manta SVs:<br>
+    <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/SKBR3_550bp_pcrFREE_S1_L001_AND_L002_R1_001.101bp.bwamem.ill.mapped.sort.bam.manta_noalt.vcf.gz">SKBR3_550bp_pcrFREE_S1_L001_AND_L002_R1_001.101bp.bwamem.ill.mapped.sort.bam.manta_noalt.vcf.gz</a></li>
+      <li>PopIns SVs:<br>
+  <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/skbr3.popins.vcf.gz">skbr3.popins.vcf.gz</a></li>
+      <li>SURVIVOR consensus SVs:<br>
+    <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/SURVIVOR_1k_min2_min50bp.vcf.gz">SURVIVOR_1k_min2_min50bp.vcf.gz</a></li>
+      <li>Allpaths-LG assembly of the Illumina reads:<br>
+  <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/skbr3.allpaths.assembly.fa.gz">skbr3.allpaths.assembly.fa.gz</a><br>
+  <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/skbr3.allpaths.contigs.fa.gz">skbr3.allpaths.contigs.fa.gz</a></li>
+      <li>Assemblytics analysis of ALLPATHS-LG assembly:<br>
+  <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/SKBR3_Illumina_AllpathsLG_Assembly.Assemblytics_structural_variants.bed.gz">SKBR3_Illumina_AllpathsLG_Assembly.Assemblytics_structural_variants.bed.gz</a></li>
+    </ul>
+  </section>
+  <p class="project-nav">Related project: <a href="../bcorganoid/index.html">Breast cancer organoids</a> · <a href="#top">Back to top ↑</a></p>
+</main>
+</body>
+</html>

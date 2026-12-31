@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Breast cancer organoids | Schatz Lab</title>
+  <link rel="stylesheet" href="../../css/site.css">
+  <link rel="stylesheet" href="../../css/project.css">
+</head>
+<body>
+<script src="../../js/header.js"></script>
+<main class="wrap project" id="top">
+  <p class="project-nav"><a href="../index.html">← Publications</a> · <a href="../../research/index.html#human">Human genetics and disease</a></p>
+  <h2>Comprehensive analysis of structural variants in breast cancer genomes using single molecule sequencing</h2>
+  <p class="project-byline">Sergey Aganezov, Sara Goodwin, Rachel Sherman, Fritz J. Sedlazeck, Gayatri Arun, Sonam Bhatia, Isac Lee, Melanie Kirsche, Robert Wappel, Melissa Kramer, Karen Kostroff, David L. Spector, Winston Timp, W. Richard McCombie, Michael C. Schatz</p>
+  <div class="project-overview">
+    <p>Improved identification of structural variants (SVs) in cancer can lead to more targeted and effective treatment options as well as advance our basic understanding of disease progression. We performed whole genome sequencing of the SKBR3 breast cancer cell-line and patient-derived tumor and normal organoids from two breast cancer patients using 10X/Illumina, PacBio, and Oxford Nanopore sequencing. We then inferred SVs and large-scale allele-specific copy number variants (CNVs) using an ensemble of methods. Our findings demonstrate that long-read sequencing allows for substantially more accurate and sensitive SV detection, with between 90% and 95% of variants supported by each long-read technology also supported by the other. We also report high accuracy for long-reads even at relatively low coverage (25x-30x). Furthermore, we inferred karyotypes from these data using our enhanced RCK algorithm to present a more accurate representation of the mutated cancer genomes, and find hundreds of variants affecting known cancer-related genes detectable only through long-read sequencing. These findings highlight the need for long-read sequencing of cancer genomes for the precise analysis of their genetic instability.</p>
+    <figure><a href="overview.jpg"><img src="overview.jpg" alt="Overview of breast cancer genome sequencing and structural variant analysis"></a></figure>
+  </div>
+  <p class="project-note"><strong>Data availability note:</strong> The original CSHL Labshare processed-data links are retained for reference. They returned HTTP 404 when checked during migration. See the raw sequencing data accessions below.</p>
+  <section>
+    <h3>Analysis Manuscripts</h3>
+    <ul>
+      <li><a href="https://genome.cshlp.org/content/early/2020/09/02/gr.260497.119">Comprehensive analysis of structural variants in breast cancer genomes using single molecule sequencing</a><br>
+  Aganezov et al. (2020) Genome Research. doi: 10.1101/gr.260497.119</li>
+      <li><a href="https://genome.cshlp.org/content/30/9/1274">Reconstruction of clone- and haplotype-specific cancer genome karyotypes from bulk tumor samples</a><br>
+  Aganezov et al. (2020) Genome Research. doi: 10.1101/gr.256701.119</li>
+    </ul>
+  </section>
+  <section>
+    <h3>Method Availability</h3>
+    <p>SV inference and comparison workflow is implemented with Snakemake v5.5.4 and is available at <a href="http://github.com/aganezov/EnsembleSV">github.com/aganezov/EnsembleSV</a>.
+RCK v1.1 utilized for cancer genome karyotype inference is available at <a href="https://github.com/aganezov/RCK">github.com/aganezov/RCK</a></p>
+  </section>
+  <section>
+    <h3>Data Availability</h3>
+    <p>Raw sequencing data for SKBR3 are available within the SRA under BioProject <a href="https://www.ncbi.nlm.nih.gov/bioproject/476239">PRJNA476239</a>. <br>
+Patient data are available within dbGaP under accession <a href="https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002210.v1.p1">phs002210.v1.p1</a></p>
+  </section>
+  <section>
+    <h3>SKBR3 Merged Analysis</h3>
+    <ul>
+      <li>SKBR3.specific.all.vcf:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/SKBR3.specific.all.vcf">SKBR3.specific.all.vcf</a></li>
+      <li>All VCF Files:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/bcorganoid.tgz">bcorganoid.tgz</a></li>
+    </ul>
+  </section>
+  <section>
+    <h3>SKBR3 PacBio-based Analysis</h3>
+    <ul>
+      <li>PacBio reads aligned with NGMLR:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/reads_lr_skbr3.fa_ngmlr-0.2.3_mapped.bam">reads_lr_skbr3.fa_ngmlr-0.2.3_mapped.bam</a></li>
+      <li>PacBio pbsv VCF:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/SKBR3_PACBIO_pbsv.vcf">SKBR3_PACBIO_pbsv.vcf</a></li>
+      <li>PacBio Sniffles VCF:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/SKBR3_PACBIO_sniffles.vcf">SKBR3_PACBIO_sniffles.vcf</a></li>
+    </ul>
+  </section>
+  <section>
+    <h3>SKBR3 Oxford Nanopore-based Analysis</h3>
+    <ul>
+      <li>ONT reads aligned with NGMLR:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/skbr3.ont.sort.bam">skbr3.ont.sort.bam</a></li>
+      <li>ONT pbsv VCF:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/SKBR3_ONT_pbsv.vcf">SKBR3_ONT_pbsv.vcf</a></li>
+      <li>ONT Sniffles VCF:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/SKBR3_ONT_sniffles.vcf">SKBR3_ONT_sniffles.vcf</a></li>
+    </ul>
+  </section>
+  <section>
+    <h3>SKBR3 10X Genomics-based Analysis</h3>
+    <ul>
+      <li>10X reads aligned with LongRanger:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/skbr3.10x.sort.bam">skbr3.10x.sort.bam</a></li>
+      <li>10X GrocSV VCF:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/SKBR3_10x_grocsvs.vcf">SKBR3_10x_grocsvs.vcf</a></li>
+      <li>10X SVABA Indel VCF:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/SKBR3_10x_indel_svaba.vcf">SKBR3_10x_indel_svaba.vcf</a></li>
+      <li>10X SVABA SVs VCF:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/SKBR3_10x_sv_svaba.vcf">SKBR3_10x_sv_svaba.vcf</a></li>
+      <li>10X LongRanger Dels VCF:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/SKBR3_10x_longranger_dels.vcf">SKBR3_10x_longranger_dels.vcf</a></li>
+      <li>10X LongRanger Large SVs VCF:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/SKBR3_10x_longranger_large_svs.vcf">SKBR3_10x_longranger_large_svs.vcf</a></li>
+      <li>10X Lumpy SVs VCF:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/SKBR3_10x_lumpy.vcf">SKBR3_10x_lumpy.vcf</a></li>
+      <li>10X Manta SVs VCF:<br>
+        <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/bcorganoid/SKBR3_10x_manta.vcf">SKBR3_10x_manta.vcf</a></li>
+    </ul>
+  </section>
+  <section>
+    <h3>SKBR3 Illumina PE-based Analysis</h3>
+    <ul>
+      <li>Illumina PE550 reads aligned with BWA-MEM:<br>
+    <a href="http://labshare.cshl.edu/shares/schatzlab/www-data/skbr3/SKBR3_550bp_pcrFREE_S1_L001_AND_L002_R1_001.101bp.bwamem.ill.mapped.sort.bam">SKBR3_550bp_pcrFREE_S1_L001_AND_L002_R1_001.101bp.bwamem.ill.mapped.sort.bam</a></li>
+    </ul>
+  </section>
+  <p class="project-nav">Related project: <a href="../SKBR3/index.html">SKBR3</a> · <a href="#top">Back to top ↑</a></p>
+</main>
+</body>
+</html>

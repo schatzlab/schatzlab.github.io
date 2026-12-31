@@ -71,3 +71,5 @@ li span{max-width:92ch}
   .publications [role=search]{display:grid;grid-template-columns:1fr}
   .publications input,.publications select{width:100%;max-width:none}
 }
+
+.news-source{display:block;font-size:14px;color:#49657b;margin-top:4px}
