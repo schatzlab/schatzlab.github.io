@@ -1,7 +1,6 @@
-main{width:calc(100% - 2 * var(--gutter));max-width:1160px;margin:auto;padding:36px 0}
-.lead{max-width:1050px;font-size:22px}
-.intro{max-width:1050px}
-.research-overview{display:grid;grid-template-columns:minmax(0,1fr) 34%;align-items:center;gap:5%;margin:28px 0 40px}
+main{margin-inline:var(--gutter);padding:36px 0}
+.lead{font-size:22px}
+.research-overview{display:grid;grid-template-columns:minmax(0,1fr) min(34%,391px);align-items:center;gap:5%;margin:28px 0 40px}
 .pathway{grid-column:2;grid-row:1;margin:0;border:0}
 .pathway img{display:block;width:100%;height:auto;max-height:none;padding:0;cursor:zoom-in}
 .areas{grid-column:1;grid-row:1}
@@ -23,6 +22,9 @@ section h3{font-size:34px;margin:0;display:flex;align-items:center;gap:12px}
 section h3::before{content:"";flex:0 0 56px;height:56px;background:url(../images/research.webp) var(--icon) / 400% 200% no-repeat;mix-blend-mode:multiply}
 section p{margin:0}
 .question{color:#006b78;font:21px/1.33 Georgia,serif;margin:12px 0}
+.section-copy{grid-column:1;grid-row:1/4}
+section:nth-of-type(even) .section-copy{grid-column:2}
+.section-copy p:not(.question) + p{margin-top:12px}
 figure{grid-column:2;grid-row:1/4;align-self:center;background:#fff}
 section:nth-of-type(even) figure{grid-column:1}
 figure img{width:100%;height:auto;max-height:350px;object-fit:contain;display:block;padding:12px;cursor:zoom-in}
