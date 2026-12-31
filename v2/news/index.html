@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>News | Schatz Lab</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link rel="stylesheet" href="../css/news.css">
+  <script defer src="../data/news.js"></script>
+  <script defer src="../js/news.js"></script>
+</head>
+<body>
+<script src="../js/header.js"></script>
+<main class="wrap">
+  <div class="heading">
+    <h2>Lab news</h2>
+    <div role="search">
+      <input type="search" aria-label="Search news" placeholder="Search news">
+      <select aria-label="Filter by year"><option value="">All years</option></select>
+    </div>
+  </div>
+  <div class="archive-layout">
+    <div class="years" role="group" aria-label="Filter news by year">
+      <small>Browse by year</small>
+    </div>
+    <div>
+      <p role="status"></p>
+      <div id="stories"></div>
+    </div>
+  </div>
+  <noscript><a href="https://schatz-lab.org/news/">Read the original archive</a></noscript>
+  <a href="#top">Back to top ↑</a>
+</main>
+</body>
+</html>

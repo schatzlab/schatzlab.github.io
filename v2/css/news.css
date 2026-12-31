@@ -1,0 +1,43 @@
+main{padding:38px 0 55px}
+.heading,[role=search]{display:flex;align-items:center;gap:12px}
+.heading{justify-content:space-between;margin-bottom:26px}
+input,select{border:1px solid #bad1dd;background:white;color:#103656;border-radius:6px;font:inherit;font-size:16px;padding:9px 12px;height:44px}
+input{width:300px;min-width:0}
+select{cursor:pointer}
+[role=status]:empty{display:none}
+section{margin-bottom:34px}
+h3{background:#eef6fa;padding:9px 16px;margin:0;font-size:26px;position:sticky;top:0}
+ul{padding:0;list-style:none;margin:0}
+li{display:grid;grid-template-columns:155px 1fr;line-height:1.45;border-bottom:1px solid #dae6eb;padding:14px 16px;overflow-wrap:anywhere}
+time{margin:3px 0 0;font-size:14px;text-transform:none;letter-spacing:0}
+li span{max-width:92ch}
+@media(max-width:720px){
+  main{padding-top:24px}
+  .heading{display:block;margin-bottom:18px}
+  [role=search]{margin-top:16px;gap:8px}
+  input{flex:1;width:0}
+  li{display:block;padding:12px 4px}
+  time{margin:0 0 3px}
+  h3{padding:8px 10px;font-size:23px}
+}
+[hidden]{display:none}
+
+.archive-layout{display:grid;grid-template-columns:170px minmax(0,1fr);gap:clamp(24px,3vw,48px)}
+.years{position:sticky;top:12px;align-self:start;max-height:calc(100vh - 24px);overflow:auto}
+.years small{display:block;padding:0 12px 9px}
+.years button{display:flex;align-items:center;justify-content:space-between;width:100%;height:clamp(32px,4.9vh,40px);padding:0 12px;border:0;border-radius:5px;font:inherit;font-size:16px;font-weight:550;font-variant-numeric:tabular-nums}
+.years button span{font-size:13px;color:#557086}
+.years button[aria-pressed=true]{background:#006b78;color:white}
+.years button[aria-pressed=true] span{color:white}
+.years button:focus-visible{outline:2px solid #103656;outline-offset:-3px}
+[role=status]{margin-top:0}
+@media(min-width:450px){select{display:none}}
+@media(max-width:449px){
+  .years{display:none}
+  .archive-layout{display:block}
+}
+@media(min-width:450px) and (max-width:720px){
+  .archive-layout{grid-template-columns:82px minmax(0,1fr);gap:14px}
+  .years small,.years button span{display:none}
+  .years button{justify-content:center;padding:0;font-size:15px}
+}
