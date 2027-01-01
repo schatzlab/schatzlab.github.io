@@ -2,7 +2,7 @@ main{margin-inline:var(--gutter);padding:36px 0}
 .lead{font-size:22px}
 .biology{--accent:#146353;--tint:#e5f4ec}
 .informatics{--accent:#164c7d;--tint:#e6f1fb}
-.community{--accent:#654683;--tint:#f2ecfa}
+.community{--accent:#8a6016;--tint:#fbf2dc}
 .areas>div,section,figcaption{background:var(--tint)}
 .areas{display:grid;grid-template-columns:repeat(3,1fr);margin:28px 0 40px;border:1px solid #cadde6;border-radius:9px;overflow:hidden}
 .areas>div{display:grid;grid-row:span 4;grid-template-rows:subgrid}
@@ -25,7 +25,8 @@ main{margin-inline:var(--gutter);padding:36px 0}
 .areas a[href="#ai"],section#ai{--icon:66.667% 100%}
 .areas a[href="#platforms"],section#platforms{--icon:100% 100%}
 section{border-top:1px solid #cadde6;padding:16px clamp(16px,3vw,32px);display:grid;grid-template-columns:1.2fr 1fr;column-gap:5%;align-items:start;scroll-margin-top:8px}
-section + section,section + footer{margin-top:24px}
+section + section{margin-top:0}
+section + footer{margin-top:24px}
 .research-category{margin:36px 0 0;padding:15px clamp(16px,3vw,32px);background:var(--accent);color:white;text-align:center;font-size:clamp(25px,3vw,34px);border-radius:9px 9px 0 0}
 section:nth-of-type(even){grid-template-columns:1fr 1.2fr}
 section:nth-of-type(even){background:color-mix(in srgb,var(--tint) 46%,white)}
@@ -82,7 +83,7 @@ h4{font-size:19px}
 footer{padding:22px 18px}
 }
 
-#partners{background:white;border:1px solid #cfc6de;border-radius:10px;overflow:hidden}
+#partners{background:white;border:1px solid #dfc894;border-radius:10px;overflow:hidden}
 .map-stage{position:relative;background:#e6f4f7}
 .map-stage svg{display:block;width:100%;font:600 25px Arial,sans-serif;fill:#07576a}
 .world-map{background:url(../images/world.svg) center/contain no-repeat}
@@ -107,3 +108,9 @@ footer{padding:22px 18px}
 .map-zoom{display:block;width:100%;height:auto;border:0;border-radius:0;font-family:inherit;font-size:16px;font-weight:600;color:var(--accent);padding:12px}
 .world-map{margin-bottom:0}
 }
+
+/* Compact project marks for the platform and consortium directories. */
+.logo-list li{display:grid;grid-template-columns:92px minmax(0,1fr);column-gap:12px;align-content:start;align-items:start}
+.logo-list li>.entry-logo-link{grid-column:1;grid-row:1/5;align-self:start;display:block;width:92px;height:62px;background:#fff;border:1px solid #e5d6b5;border-radius:6px;padding:5px;box-sizing:border-box}
+.logo-list .entry-logo{display:block;width:100%;height:100%;object-fit:contain;background:transparent;padding:0}
+.logo-list li>:not(.entry-logo-link){grid-column:2}

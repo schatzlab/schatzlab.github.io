@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Research | Schatz Lab</title>
 <link rel="stylesheet" href="../css/site.css">
-<link rel="stylesheet" href="../css/research.css?v=20">
+<link rel="stylesheet" href="../css/research.css?v=25">
 </head>
 <body>
 <script src="../js/header.js"></script>
@@ -138,8 +138,8 @@
 <h3>Artificial intelligence and machine learning</h3>
 <p class="question">How can we identify the variants most likely to affect gene function?</p>
 <p>A person’s genome can contain hundreds of rare structural variants. To identify those most likely to contribute to disease, we developed Watershed-SV with collaborators to combine information about each variant with measurements of gene expression from the same person. We are extending this work to predict how changes in regulatory DNA affect molecular and clinical traits. We also use machine learning to call variants from long reads with Clairvoyante, accelerate sequence searches with Sapling and assess microbial classifications with Perseus. With Orbit, we are exploring how AI agents can run analyses in Galaxy while keeping a record that other scientists can inspect and reproduce.</p>
-<figure><a href="../images/highlights/orbit.png" target="_blank" rel="noopener"><img loading="lazy" width="1250" height="677" src="../images/highlights/orbit.png" alt="Orbit workspace with project files, an AI conversation and a circular tree in the results panel."></a>
-<figcaption>Orbit connects a researcher’s questions to Galaxy analyses, project files and results. <a href="https://www.biorxiv.org/content/10.64898/2026.10.26.761864v1">Baker et al., 2026</a></figcaption></figure>
+<figure><a href="../images/highlights/clairvoyante-architecture.webp" target="_blank" rel="noopener"><img loading="lazy" width="2048" height="1081" src="../images/highlights/clairvoyante-architecture.webp" alt="Clairvoyante multi-task convolutional neural network architecture for variant calling from long sequencing reads."></a>
+<figcaption>Clairvoyante uses deep learning to identify genetic variants from long-read sequencing data. <a href="https://www.nature.com/articles/s41467-019-09025-z">Luo et al., 2019</a></figcaption></figure>
 <div class="papers"><h4>Selected publications</h4>
 <ul>
 <li><a href="https://www.biorxiv.org/content/10.64898/2026.10.26.761864v1">Verifiable Agentic Science on Public Infrastructure</a><span>Baker et al. · <i>bioRxiv</i> · 2026</span></li>
@@ -156,16 +156,17 @@
 <h3>Scientific computing platforms</h3>
 <p class="question">How can researchers analyze petabytes of genomic data from a web browser?</p>
 <p>Moving large genomic datasets to each lab can take weeks. Alongside co-principal investigators Anton Nekrutenko, Jeremy Goecks, and Daniel Blankenberg, we help lead <a href="https://galaxyproject.org/">Galaxy</a>, where researchers can run analyses in a browser and share each step of a workflow. We work with Jonathan Lawson and Robert Carroll on NHGRI’s <a href="https://anvilproject.org/">AnVIL</a> so researchers can analyze genomic data where they are stored. Through the NIH Common Fund Data Ecosystem’s Cloud Workspace Implementation Center (<a href="https://cfdeworkspace.org/">CWIC</a>), we work with James Carson to bring together data from multiple research programs. We also develop reusable workflows with cancer researchers through <a href="https://cancer.usegalaxy.org/">Galaxy-ITCR</a> and infectious disease researchers through <a href="https://brc-analytics.org/">BRC-Analytics</a>.</p>
-<figure class="cover-figure"><div class="cover-pair" style="--cover-aspect:0.770000"><a href="../images/highlights/anvil.gif" target="_blank" rel="noopener"><img loading="lazy" width="154" height="200" src="../images/highlights/anvil.gif" alt="Cell Genomics cover featuring the AnVIL platform."></a>
+<figure class="cover-figure"><div class="cover-pair" style="--cover-aspect:0.769531"><a href="../images/highlights/anvil-cell-genomics-cover.webp" target="_blank" rel="noopener"><img loading="lazy" width="591" height="768" src="../images/highlights/anvil-cell-genomics-cover.webp" alt="Cell Genomics cover featuring the AnVIL platform."></a>
 <a href="../images/highlights/galaxy-rnaseq-v2.webp" target="_blank" rel="noopener"><img loading="lazy" width="1435" height="1856" src="../images/highlights/galaxy-rnaseq-v2.webp" alt="Galaxy workspace displaying an RNA-seq analysis history and MultiQC report."></a></div>
 <figcaption>AnVIL and Galaxy provide open computing platforms for sharing genomic data and conducting reproducible analyses at scale. <a href="https://doi.org/10.1016/j.xgen.2021.100085">Schatz et al., 2022</a> · <a href="https://doi.org/10.1093/nar/gkag469">The Galaxy Community, 2026</a></figcaption></figure>
 <div class="papers"><h4>Research platforms</h4>
-<ul>
-<li><a href="https://galaxyproject.org/">Galaxy</a><span>Accessible and reproducible biomedical data analysis</span><span>PIs: Michael Schatz, Anton Nekrutenko, Daniel Blankenberg, Jeremy Goecks</span></li>
-<li><a href="https://anvilproject.org/">AnVIL</a><span>Cloud-based genomic data sharing and analysis for the National Genome Research Institute (NHGRI)</span><span>PIs: Michael Schatz, Jonathan Lawson, Robert Carroll</span></li>
-<li><a href="https://cfdeworkspace.org/">CWIC</a><span>Cloud workspaces for integrating and analyzing NIH Common Fund data</span><span>PIs: Michael Schatz, James Carson, Anton Nekrutenko, Shava Smallen</span></li>
-<li><a href="https://brc-analytics.org/">BRC-Analytics</a><span>Reproducible multi-omics analysis for infectious disease research</span><span>PIs: Michael Schatz, Anton Nekrutenko, Sergei Kosakovsky Pond, Maximilian Haeussler, Kelsey Beavers</span></li>
-<li><a href="https://cancer.usegalaxy.org/">Galaxy-ITCR</a><span>Computational workflows for cancer data analysis</span><span>PIs: Michael Schatz, Jeremy Goecks</span></li>
+<ul class="logo-list">
+<li><a class="entry-logo-link" href="https://anvilproject.org/" aria-label="AnVIL website"><img class="entry-logo" loading="lazy" width="80" height="54" src="../images/logos/anvil-trim.png" alt=""></a><a href="https://anvilproject.org/">AnVIL</a><span>Cloud-based genomic data sharing and analysis for the National Human Genome Research Institute (NHGRI)</span><span>PIs: Michael Schatz, Jonathan Lawson, Robert Carroll</span></li>
+<li><a class="entry-logo-link" href="https://brc-analytics.org/" aria-label="BRC-Analytics website"><img class="entry-logo" loading="lazy" width="80" height="54" src="../images/logos/brc-analytics-trim.png" alt=""></a><a href="https://brc-analytics.org/">BRC-Analytics</a><span>Reproducible multi-omics analysis for infectious disease research</span><span>PIs: Michael Schatz, Anton Nekrutenko, Sergei Kosakovsky Pond, Maximilian Haeussler, Kelsey Beavers</span></li>
+<li><a class="entry-logo-link" href="https://cfdeworkspace.org/" aria-label="CWIC website"><img class="entry-logo" loading="lazy" width="80" height="54" src="../images/logos/cwic-trim.png" alt=""></a><a href="https://cfdeworkspace.org/">CWIC</a><span>Cloud workspaces for integrating and analyzing NIH Common Fund data</span><span>PIs: Michael Schatz, James Carson, Anton Nekrutenko, Shava Smallen</span></li>
+<li><a class="entry-logo-link" href="https://galaxyproject.org/" aria-label="Galaxy website"><img class="entry-logo" loading="lazy" width="80" height="54" src="../images/logos/galaxy-project.png" alt=""></a><a href="https://galaxyproject.org/">Galaxy</a><span>Accessible and reproducible biomedical data analysis</span><span>PIs: Michael Schatz, Anton Nekrutenko, Daniel Blankenberg, Jeremy Goecks</span></li>
+<li><a class="entry-logo-link" href="https://cancer.usegalaxy.org/" aria-label="Galaxy-ITCR website"><img class="entry-logo" loading="lazy" width="80" height="54" src="../images/logos/galaxy-itcr.png" alt=""></a><a href="https://cancer.usegalaxy.org/">Galaxy-ITCR</a><span>Computational workflows for cancer data analysis</span><span>PIs: Michael Schatz, Anton Nekrutenko, Jeremy Goecks</span></li>
+<li><a class="entry-logo-link" href="https://genomeark2.org/" aria-label="GenomeArk website"><img class="entry-logo" loading="lazy" width="80" height="54" src="../images/logos/genomeark2.png" alt=""></a><a href="https://genomeark2.org/">GenomeArk</a><span>Exploration and analysis of vertebrate reference genomes with Galaxy workflows</span><span>PIs: Michael Schatz, Anton Nekrutenko, Sergei Kosakovsky Pond, Maximilian Haeussler</span></li>
 </ul></div>
 <div class="papers"><h4>Selected publications</h4>
 <ul>
@@ -206,12 +207,12 @@
 <div id="partners"></div>
 <script src="../js/collaborators.js" defer></script>
 <h4>Research consortia</h4>
-<ul>
-<li><a href="https://www.telomere2telomere.org/">Telomere-to-Telomere Consortium (T2T)</a><span>We helped assemble the first complete human genome, resolving repetitive regions missing from earlier references.</span></li>
-<li><a href="https://humanpangenome.org/">Human Pangenome Reference Consortium (HPRC)</a><span>We compare genomes from diverse populations to represent human genetic variation in a shared reference.</span></li>
-<li><a href="https://allofus.nih.gov/">All of Us Research Program (AoU)</a><span>We use long reads to identify structural variants and investigate their links to health and disease.</span></li>
-<li><a href="https://vertebrategenomesproject.org/">Vertebrate Genomes Project (VGP)</a><span>We develop Galaxy workflows for assembling and evaluating reference genomes across vertebrate species.</span></li>
-<li><a href="https://biodigs.org/">BioDiversity and Informatics for Genomics Scholars (BioDIGS)</a><span>Collaborative soil metagenomics research and genomics education across institutions.</span></li>
+<ul class="logo-list">
+<li><a class="entry-logo-link" href="https://allofus.nih.gov/" aria-label="All of Us Research Program (AoU) website"><img class="entry-logo" loading="lazy" width="80" height="54" src="../images/logos/all-of-us.svg" alt=""></a><a href="https://allofus.nih.gov/">All of Us Research Program (AoU)</a><span>We use long reads to identify structural variants and investigate their links to health and disease.</span></li>
+<li><a class="entry-logo-link" href="https://biodigs.org/" aria-label="BioDiversity and Informatics for Genomics Scholars (BioDIGS) website"><img class="entry-logo" loading="lazy" width="80" height="54" src="../images/logos/biodigs-trim.png" alt=""></a><a href="https://biodigs.org/">BioDiversity and Informatics for Genomics Scholars (BioDIGS)</a><span>Collaborative soil metagenomics research and genomics education across institutions.</span></li>
+<li><a class="entry-logo-link" href="https://humanpangenome.org/" aria-label="Human Pangenome Reference Consortium (HPRC) website"><img class="entry-logo" loading="lazy" width="80" height="54" src="../images/logos/hprc-trim.png" alt=""></a><a href="https://humanpangenome.org/">Human Pangenome Reference Consortium (HPRC)</a><span>We compare genomes from diverse populations to represent human genetic variation in a shared reference.</span></li>
+<li><a class="entry-logo-link" href="https://www.telomere2telomere.org/" aria-label="Telomere-to-Telomere Consortium (T2T) website"><img class="entry-logo" loading="lazy" width="80" height="54" src="../images/logos/t2t-trim.png" alt=""></a><a href="https://www.telomere2telomere.org/">Telomere-to-Telomere Consortium (T2T)</a><span>We helped assemble the first complete human genome, resolving repetitive regions missing from earlier references.</span></li>
+<li><a class="entry-logo-link" href="https://vertebrategenomesproject.org/" aria-label="Vertebrate Genomes Project (VGP) website"><img class="entry-logo" loading="lazy" width="80" height="54" src="../images/logos/vgp-trim.png" alt=""></a><a href="https://vertebrategenomesproject.org/">Vertebrate Genomes Project (VGP)</a><span>We develop Galaxy workflows for assembling and evaluating reference genomes across vertebrate species.</span></li>
 </ul>
 <h4>At Johns Hopkins University</h4>
 <ul>
