@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Research | Schatz Lab</title>
 <link rel="stylesheet" href="../css/site.css">
-<link rel="stylesheet" href="../css/research.css?v=9">
+<link rel="stylesheet" href="../css/research.css?v=20">
 </head>
 <body>
 <script src="../js/header.js"></script>
@@ -14,32 +14,35 @@
 <h2>Connecting Genotype to Phenotype</h2>
 <p class="lead">How does variation in DNA give rise to the extraordinary diversity of life?</p>
 <p class="intro">A change in DNA can alter when a gene turns on, how much of a protein a cell makes, or how that protein works. We study how these molecular changes influence disease risk in people, flowering time in plants, and the ability of microbes to adapt to their surroundings. We develop sequencing methods, algorithms, and AI models to find genetic variants and predict their effects, and we build open computing platforms so others can explore these connections.</p>
-<div class="research-overview">
-<figure class="pathway">
-  <a href="../images/research-atlas.webp?v=3" target="_blank" rel="noopener">
-    <img src="../images/research-atlas.webp?v=3" width="1122" height="1402" alt="Twenty close-ups from lab research, including chromosomes, fluorescence microscopy, tomato specimens, microbes, Circos plots, a nanopore illustration, and a Galaxy workflow.">
-  </a>
-</figure>
-<div class="areas" role="navigation" aria-labelledby="area-title">
-  <h3 id="area-title">Research areas</h3>
-  <ul>
-    <li><a href="#human">Human genetics and disease</a> — Discovering how genetic variation contributes to cancer, autism, and other complex conditions.</li>
-    <li><a href="#plants">Plant genomics and evolution</a> — Investigating the genetic basis of plant diversity, domestication, and crop improvement.</li>
-    <li><a href="#microbes">Microbiology and metagenomics</a> — Studying how microbial communities evolve and respond to their environment.</li>
-    <li><a href="#assembly">Genome assembly and pangenomics</a> — Reconstructing complete genomes and comparing them within and across species.</li>
-    <li><a href="#algorithms">Algorithms and genome technologies</a> — Developing methods to detect genetic changes that conventional sequencing misses.</li>
-    <li><a href="#ai">Artificial intelligence and machine learning</a> — Predicting how genetic variants affect gene regulation, cell function, and complex traits.</li>
-    <li><a href="#platforms">Scientific computing platforms</a> — Building open platforms that let researchers share data and reproduce analyses at scale.</li>
-  </ul>
+<div class="areas" role="navigation" aria-label="Research areas">
+  <div class="biology">
+    <h3>Genetics &amp; Genomics</h3>
+    <a href="#human"><strong>Human genetics and disease</strong>How genetic variation contributes to cancer, autism, and other complex conditions.</a>
+    <a href="#plants"><strong>Plant genomics and evolution</strong>How domestication and evolution shape flowering time, fruit size, and other crop traits.</a>
+    <a href="#microbes"><strong>Microbiology and metagenomics</strong>How microbial communities respond to changes in the gut and in soil.</a>
+  </div>
+  <div class="informatics">
+    <h3>Genome Informatics</h3>
+    <a href="#assembly"><strong>Genome assembly and pangenomics</strong>Reconstructing complete genomes and comparing them within and across species.</a>
+    <a href="#algorithms"><strong>Algorithms and genome technologies</strong>Finding structural variants and DNA modifications in long sequencing reads.</a>
+    <a href="#ai"><strong>Artificial intelligence and machine learning</strong>Predicting which genetic variants change gene activity and influence traits.</a>
+  </div>
+  <div class="community">
+    <h3>Gateways &amp; Training</h3>
+    <a href="#platforms"><strong>Scientific computing platforms</strong>Building open platforms for sharing genomic data and reproducing analyses at scale.</a>
+    <a href="#training"><strong>Training &amp; outreach</strong>Teaching genomic data analysis and helping trainees present their research.</a>
+    <a href="#collaborators"><strong>Network</strong>Working with Johns Hopkins colleagues and international genome consortia.</a>
+  </div>
 </div>
-</div>
-<section id="human">
+<h2 class="research-category biology">Genetics &amp; Genomics</h2>
+<section id="human" class="biology">
 <div class="section-copy">
 <h3>Human genetics and disease</h3>
 <p class="question">Which genetic changes contribute to disease, and how do they alter cell function?</p>
 <p>We study the genetics of disease at scales ranging from individual tumors to families to large populations, choosing the sequencing and analysis methods that suit each question. In individual tumors, we use long-read sequencing to reconstruct complex changes such as <i>HER2</i> amplifications in breast cancer and study how mutations can alter gene regulation in pancreatic cancer. In families affected by autism, we compare the DNA of children and their parents to identify mutations that arose in the child and understand their contribution to autism. Through the All of Us Research Program, we ask how common structural variants are across populations and how strongly they are associated with conditions such as asthma and hypertensive heart failure. Together, these studies connect what a variant does in a cell with how it contributes to disease in families and across populations.</p>
 </div>
-<figure><a href="../images/highlights/skbr3-genome-research.jpg" target="_blank" rel="noopener"><img loading="lazy" src="../images/highlights/skbr3-genome-research.jpg" alt="Genome Research cover illustrating structural variation in the SK-BR-3 breast cancer genome."></a>
+<figure class="cover-figure"><div class="cover-pair" style="--cover-aspect:0.772949"><a href="../images/highlights/skbr3-genome-research.jpg" target="_blank" rel="noopener"><img loading="lazy" width="1583" height="2048" src="../images/highlights/skbr3-genome-research.jpg" alt="Genome Research cover illustrating structural variation in the SK-BR-3 breast cancer genome."></a>
+<a href="../images/highlights/skbr3-figure4.webp" target="_blank" rel="noopener"><img loading="lazy" width="645" height="466" src="../images/highlights/skbr3-figure4.webp" alt="Long-read sequencing reveals the KLHDC2-SNTB1 gene fusion through three structural variants in SK-BR-3"></a></div>
 <figcaption><i>Genome Research</i> featured our long-read analysis of the SK-BR-3 breast cancer genome on its August 2018 cover. <a href="https://doi.org/10.1101/gr.231100.117">Nattestad et al., 2018</a></figcaption></figure>
 <div class="papers"><h4>Selected publications</h4>
 <ul>
@@ -52,13 +55,14 @@
 </ul>
 <a class="back" href="#research">Back to overview ↑</a></div>
 </section>
-<section id="plants">
+<section id="plants" class="biology">
 <div class="section-copy">
 <h3>Plant genomics and evolution</h3>
 <p class="question">Why can the same genetic change produce different traits in related plants?</p>
 <p>How does domestication change the variation available to breeders? When will a genetic change have the same effect in another species? With Zachary Lippman and colleagues, we compare tomato, eggplant, and their wild relatives to answer these questions. Wild relatives reveal variation that may have been lost during domestication. In tomatoes, we have linked gene duplications to larger fruit and to the removal of a breeding barrier. By comparing related plants, we can ask whether an extra gene copy changes how a plant responds to an edit and use that evidence to guide crop improvement. We also study how flowering time and prickles evolved across species. With Ian Henderson and colleagues, we use <i>Arabidopsis</i> to investigate how repetitive DNA and epigenetic marks organize centromeres.</p>
 </div>
-<figure><a href="../images/highlights/solanum.png" target="_blank" rel="noopener"><img loading="lazy" src="../images/highlights/solanum.png" alt="Nature cover showing the diversity of Solanum fruits."></a>
+<figure class="cover-figure"><div class="cover-pair" style="--cover-aspect:0.753425"><a href="../images/highlights/solanum.png" target="_blank" rel="noopener"><img loading="lazy" width="440" height="584" src="../images/highlights/solanum.png" alt="Nature cover showing the diversity of Solanum fruits."></a>
+<a href="../images/highlights/solanum-figure1e.webp" target="_blank" rel="noopener"><img loading="lazy" width="900" height="1132" src="../images/highlights/solanum-figure1e.webp" alt="GENESPACE plot showing gene macrosynteny across the Solanum pangenome relative to tomato"></a></div>
 <figcaption>The diversity of fruits in the genus <i>Solanum</i>, featured on the cover of <i>Nature</i>. <a href="https://www.nature.com/articles/s41586-025-08619-6">Benoit et al., 2025</a></figcaption></figure>
 <div class="papers"><h4>Selected publications</h4>
 <ul>
@@ -71,12 +75,13 @@
 </ul>
 <a class="back" href="#research">Back to overview ↑</a></div>
 </section>
-<section id="microbes">
+<section id="microbes" class="biology">
 <h3>Microbiology and metagenomics</h3>
 <p class="question">How do microbial communities respond to changes in their environment?</p>
 <p>In the human gut, neighboring microbes can influence whether a strain of <i>Klebsiella pneumoniae</i> thrives. We study how these interactions shape colonization and how bacteria gain and lose antibiotic resistance genes during treatment. Through BioDIGS, students and researchers at more than 40 institutions collect and analyze soil samples to investigate how local environmental conditions shape microbial diversity. Many organisms in these samples have no close match in reference databases. We developed Perseus to determine how precisely a DNA sequence can be classified, and we work on BRC-Analytics to help researchers compare pathogen genomes and analyze gene expression.</p>
-<figure><a href="../images/highlights/biodigs.png" target="_blank" rel="noopener"><img loading="lazy" src="../images/highlights/biodigs.png" alt="Map of BioDIGS sampling sites across the United States with photographs of the field locations."></a>
-<figcaption>BioDIGS participants sample soils across the United States, connecting local field observations with metagenomic data. <a href="https://pubmed.ncbi.nlm.nih.gov/41461908/">BioDIGS Consortium, 2026</a></figcaption></figure>
+<figure><div class="cover-pair" style="--cover-aspect:1.139601;--pair-aspect:1.966248"><a href="../images/highlights/biodigs.png" target="_blank" rel="noopener"><img loading="lazy" width="1200" height="1053" src="../images/highlights/biodigs.png" alt="Map of BioDIGS sampling sites across the United States with photographs of the field locations."></a>
+<a href="../images/highlights/microbiology-galaxy-heatmap.webp" target="_blank" rel="noopener"><img loading="lazy" width="1154" height="1396" src="../images/highlights/microbiology-galaxy-heatmap.webp" alt="Hierarchically clustered heatmap of microbial taxonomic profiles across samples."></a></div>
+<figcaption>BioDIGS and the Microbiology Galaxy Lab connect microbial community sampling with reproducible metagenomic analysis. <a href="https://pubmed.ncbi.nlm.nih.gov/41461908/">BioDIGS Consortium, 2026</a> · <a href="https://www.nature.com/articles/s42003-026-10750-7">Nasr et al., 2026</a></figcaption></figure>
 <div class="papers"><h4>Selected publications</h4>
 <ul>
 <li><a href="https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag687/8802100">Perseus: Lineage-Aware Refinement of Kraken2 Taxonomic Classification for Long Read Metagenomes</a><span>Nguyen &amp; Schatz · <i>Bioinformatics</i> · 2026</span></li>
@@ -88,13 +93,15 @@
 </ul>
 <a class="back" href="#research">Back to overview ↑</a></div>
 </section>
-<section id="assembly">
+<h2 class="research-category informatics">Genome Informatics</h2>
+<section id="assembly" class="informatics">
 <div class="section-copy">
 <h3>Genome assembly and pangenomics</h3>
 <p class="question">What do we learn when we can compare complete genomes?</p>
 <p>A high-quality genome assembly is the foundation for comparative genomics, functional genomics, and nearly every other area of genome biology. It gives researchers a way to locate genes and regulatory elements, interpret experiments, and compare corresponding regions across individuals and species. Through the Telomere-to-Telomere Consortium, we helped assemble the first complete human genome, including long stretches of repetitive DNA. Through the Human Pangenome Reference Consortium, we ask how these regions vary across people and which sequences a single reference leaves out. We develop reusable Galaxy workflows with the Vertebrate Genomes Project so other groups can assemble and evaluate new references. Panagram lets us trace conservation and variation across hundreds of species by comparing short stretches of DNA without first aligning entire genomes.</p>
 </div>
-<figure><a href="../images/highlights/t2t.png" target="_blank" rel="noopener"><img loading="lazy" src="../images/highlights/t2t.png" alt="Science cover titled Filling the Gaps, featuring the complete human genome."></a>
+<figure class="cover-figure"><div class="cover-pair" style="--cover-aspect:0.785714"><a href="../images/highlights/t2t.png" target="_blank" rel="noopener"><img loading="lazy" width="341" height="434" src="../images/highlights/t2t.png" alt="Science cover titled Filling the Gaps, featuring the complete human genome."></a>
+<a href="../images/highlights/t2t-figure2a.webp" target="_blank" rel="noopener"><img loading="lazy" width="713" height="970" src="../images/highlights/t2t-figure2a.webp" alt="Assembly string graph of the complete CHM13 human genome with chromosomes shown in distinct colors"></a></div>
 <figcaption><i>Science</i> featured the Telomere-to-Telomere Consortium’s complete human genome sequence on its cover. <a href="https://doi.org/10.1126/science.abj6987">Nurk et al., 2022</a></figcaption></figure>
 <div class="papers"><h4>Selected publications</h4>
 <ul>
@@ -107,13 +114,14 @@
 </ul>
 <a class="back" href="#research">Back to overview ↑</a></div>
 </section>
-<section id="algorithms">
+<section id="algorithms" class="informatics">
 <div class="section-copy">
 <h3>Algorithms and genome technologies</h3>
 <p class="question">How can we find genetic changes that conventional sequencing misses?</p>
 <p>Accurately measuring variation between genomes is essential for understanding how genetic differences shape traits and disease. Long reads help us resolve rearrangements by spanning their breakpoints, and we increasingly develop algorithms that take assembled genomes as input. Comparing assemblies directly lets us ask which sequences are shared, which differ in copy number, and how their organization varies among individuals. We also develop tools for the evidence available at other stages of sequencing and analysis. Uncalled4 aligns raw nanopore signals to detect chemical modifications in DNA and RNA. Sniffles identifies structural variants from long reads in individual genomes, and Jasmine matches variants across samples even when their estimated breakpoints differ.</p>
 </div>
-<figure><a href="../images/highlights/nature-methods-long-reads.webp" target="_blank" rel="noopener"><img loading="lazy" src="../images/highlights/nature-methods-long-reads.webp" alt="Nature Methods cover celebrating long-read sequencing as Method of the Year 2022."></a>
+<figure class="cover-figure"><div class="cover-pair" style="--cover-aspect:0.752427"><a href="../images/highlights/nature-methods-long-reads.webp" target="_blank" rel="noopener"><img loading="lazy" width="620" height="824" src="../images/highlights/nature-methods-long-reads.webp" alt="Nature Methods cover celebrating long-read sequencing as Method of the Year 2022."></a>
+<a href="../images/highlights/long-reads-figure1a.webp" target="_blank" rel="noopener"><img loading="lazy" width="1080" height="1247" src="../images/highlights/long-reads-figure1a.webp" alt="Schematic comparing PacBio SMRT sequencing and Oxford Nanopore sequencing methods"></a></div>
 <figcaption>Our review of accurate long-read sequencing appeared in the <a href="https://www.nature.com/nmeth/volumes/20/issues/1">January 2023 special issue of <i>Nature Methods</i></a> celebrating long-read sequencing as Method of the Year 2022.</figcaption></figure>
 <div class="papers"><h4>Selected publications</h4>
 <ul>
@@ -126,11 +134,11 @@
 </ul>
 <a class="back" href="#research">Back to overview ↑</a></div>
 </section>
-<section id="ai">
+<section id="ai" class="informatics">
 <h3>Artificial intelligence and machine learning</h3>
 <p class="question">How can we identify the variants most likely to affect gene function?</p>
 <p>A person’s genome can contain hundreds of rare structural variants. To identify those most likely to contribute to disease, we developed Watershed-SV with collaborators to combine information about each variant with measurements of gene expression from the same person. We are extending this work to predict how changes in regulatory DNA affect molecular and clinical traits. We also use machine learning to call variants from long reads with Clairvoyante, accelerate sequence searches with Sapling and assess microbial classifications with Perseus. With Orbit, we are exploring how AI agents can run analyses in Galaxy while keeping a record that other scientists can inspect and reproduce.</p>
-<figure><a href="../images/highlights/orbit.png" target="_blank" rel="noopener"><img loading="lazy" src="../images/highlights/orbit.png" alt="Orbit workspace with project files, an AI conversation and a circular tree in the results panel."></a>
+<figure><a href="../images/highlights/orbit.png" target="_blank" rel="noopener"><img loading="lazy" width="1250" height="677" src="../images/highlights/orbit.png" alt="Orbit workspace with project files, an AI conversation and a circular tree in the results panel."></a>
 <figcaption>Orbit connects a researcher’s questions to Galaxy analyses, project files and results. <a href="https://www.biorxiv.org/content/10.64898/2026.10.26.761864v1">Baker et al., 2026</a></figcaption></figure>
 <div class="papers"><h4>Selected publications</h4>
 <ul>
@@ -143,12 +151,22 @@
 </ul>
 <a class="back" href="#research">Back to overview ↑</a></div>
 </section>
-<section id="platforms">
+<h2 class="research-category community">Gateways &amp; Training</h2>
+<section id="platforms" class="community">
 <h3>Scientific computing platforms</h3>
 <p class="question">How can researchers analyze petabytes of genomic data from a web browser?</p>
 <p>Moving large genomic datasets to each lab can take weeks. Alongside co-principal investigators Anton Nekrutenko, Jeremy Goecks, and Daniel Blankenberg, we help lead <a href="https://galaxyproject.org/">Galaxy</a>, where researchers can run analyses in a browser and share each step of a workflow. We work with Jonathan Lawson and Robert Carroll on NHGRI’s <a href="https://anvilproject.org/">AnVIL</a> so researchers can analyze genomic data where they are stored. Through the NIH Common Fund Data Ecosystem’s Cloud Workspace Implementation Center (<a href="https://cfdeworkspace.org/">CWIC</a>), we work with James Carson to bring together data from multiple research programs. We also develop reusable workflows with cancer researchers through <a href="https://cancer.usegalaxy.org/">Galaxy-ITCR</a> and infectious disease researchers through <a href="https://brc-analytics.org/">BRC-Analytics</a>.</p>
-<figure><a href="../images/highlights/galaxy.png" target="_blank" rel="noopener"><img loading="lazy" src="../images/highlights/galaxy.png" alt="Galaxy workflow editor showing how connected analysis steps branch and converge."></a>
-<figcaption>A Galaxy workflow records how data move between analysis steps so others can inspect, adapt and rerun the analysis. <a href="https://doi.org/10.1093/nar/gkag469">The Galaxy Community, 2026</a></figcaption></figure>
+<figure class="cover-figure"><div class="cover-pair" style="--cover-aspect:0.770000"><a href="../images/highlights/anvil.gif" target="_blank" rel="noopener"><img loading="lazy" width="154" height="200" src="../images/highlights/anvil.gif" alt="Cell Genomics cover featuring the AnVIL platform."></a>
+<a href="../images/highlights/galaxy-rnaseq-v2.webp" target="_blank" rel="noopener"><img loading="lazy" width="1435" height="1856" src="../images/highlights/galaxy-rnaseq-v2.webp" alt="Galaxy workspace displaying an RNA-seq analysis history and MultiQC report."></a></div>
+<figcaption>AnVIL and Galaxy provide open computing platforms for sharing genomic data and conducting reproducible analyses at scale. <a href="https://doi.org/10.1016/j.xgen.2021.100085">Schatz et al., 2022</a> · <a href="https://doi.org/10.1093/nar/gkag469">The Galaxy Community, 2026</a></figcaption></figure>
+<div class="papers"><h4>Research platforms</h4>
+<ul>
+<li><a href="https://galaxyproject.org/">Galaxy</a><span>Accessible and reproducible biomedical data analysis</span><span>PIs: Michael Schatz, Anton Nekrutenko, Daniel Blankenberg, Jeremy Goecks</span></li>
+<li><a href="https://anvilproject.org/">AnVIL</a><span>Cloud-based genomic data sharing and analysis for the National Genome Research Institute (NHGRI)</span><span>PIs: Michael Schatz, Jonathan Lawson, Robert Carroll</span></li>
+<li><a href="https://cfdeworkspace.org/">CWIC</a><span>Cloud workspaces for integrating and analyzing NIH Common Fund data</span><span>PIs: Michael Schatz, James Carson, Anton Nekrutenko, Shava Smallen</span></li>
+<li><a href="https://brc-analytics.org/">BRC-Analytics</a><span>Reproducible multi-omics analysis for infectious disease research</span><span>PIs: Michael Schatz, Anton Nekrutenko, Sergei Kosakovsky Pond, Maximilian Haeussler, Kelsey Beavers</span></li>
+<li><a href="https://cancer.usegalaxy.org/">Galaxy-ITCR</a><span>Computational workflows for cancer data analysis</span><span>PIs: Michael Schatz, Jeremy Goecks</span></li>
+</ul></div>
 <div class="papers"><h4>Selected publications</h4>
 <ul>
 <li><a href="https://www.cell.com/patterns/fulltext/S2666-3899(26)00223-0">The Common Fund Data Ecosystem (CFDE)</a><span>Jurgens et al. · <i>Patterns</i> · 2026</span></li>
@@ -159,6 +177,50 @@
 <li><a href="https://doi.org/10.1093/bioinformatics/btp236">CloudBurst: Highly Sensitive Read Mapping with MapReduce</a><span>Schatz · <i>Bioinformatics</i> · 2009</span></li>
 </ul>
 <a class="back" href="#research">Back to overview ↑</a></div>
+</section>
+<section id="training" class="community">
+<div class="section-copy">
+<h3>Training &amp; outreach</h3>
+<p class="question">How can students get started in genomics and share their discoveries?</p>
+<p>In Applied Comparative Genomics at Johns Hopkins, students design a research project that can grow into independent work in the lab. Through the Galaxy Training Academy, GDSCN, and AI-GENe, we help students and educators at other institutions bring genomic analyses into their own classrooms. We help organize meetings where researchers share new methods and discoveries, including founding and serving as organizer for the CSHL Biological Data Science conference. The JXTX Foundation supports trainees who travel to conferences to present their work and meet other scientists.</p>
+</div>
+<figure>
+<a href="../images/highlights/gbcc-2025-group.webp" target="_blank" rel="noopener"><img loading="lazy" width="2048" height="1096" src="../images/highlights/gbcc-2025-group.webp" alt="Galaxy and Bioconductor Community Conference group photo at Cold Spring Harbor Laboratory"></a>
+<figcaption>2025 Galaxy and Bioconductor Community Conference at Cold Spring Harbor Laboratory, June 2025.</figcaption>
+</figure>
+<div class="papers"><h4>Courses, meetings, and training opportunities</h4>
+<ul>
+<li><a href="../teaching/#genomics">Teaching at Johns Hopkins</a><span>Course information and materials for Applied Comparative Genomics</span></li>
+<li><a href="https://galaxyproject.org/gcc/">Galaxy Community Conference (GCC)</a> &amp; <a href="https://training.galaxyproject.org/training-material/events/2026-05-18-galaxy-academy.html">Galaxy Training Academy (GTA)</a><span>In-person conferences and online training in browser-based data analysis</span></li>
+<li><a href="https://www.gdscn.org/">GDSCN</a> &amp; <a href="https://aigeneproject.org/">AI-GENe</a><span>Genomic data science and AI education at teaching-intensive institutions</span></li>
+<li><a href="https://meetings.cshl.edu/meetings.aspx?meet=DATA&amp;year=26">Biological Data Science</a><span>Cold Spring Harbor Laboratory meeting on algorithms, software, and infrastructure</span></li>
+<li><a href="https://www.agbt.org/">Advances in Genome Biology and Technology (AGBT)</a><span>Meetings on genome technology, agriculture, and precision health</span></li>
+<li><a href="https://jxtxfoundation.org/">JXTX Foundation</a><span>Conference travel awards for trainees in computational biology and data science</span></li>
+</ul>
+<a class="back" href="#research">Back to overview ↑</a></div>
+</section>
+<section id="collaborators" class="community">
+<h3>Network</h3>
+<p class="question">Where do we work together on genomics?</p>
+<p class="map-caption">Explore five regional Galaxy servers and selected U.S. research partners. Select a lab name to visit the investigator’s page.</p>
+<div id="partners"></div>
+<script src="../js/collaborators.js" defer></script>
+<h4>Research consortia</h4>
+<ul>
+<li><a href="https://www.telomere2telomere.org/">Telomere-to-Telomere Consortium (T2T)</a><span>We helped assemble the first complete human genome, resolving repetitive regions missing from earlier references.</span></li>
+<li><a href="https://humanpangenome.org/">Human Pangenome Reference Consortium (HPRC)</a><span>We compare genomes from diverse populations to represent human genetic variation in a shared reference.</span></li>
+<li><a href="https://allofus.nih.gov/">All of Us Research Program (AoU)</a><span>We use long reads to identify structural variants and investigate their links to health and disease.</span></li>
+<li><a href="https://vertebrategenomesproject.org/">Vertebrate Genomes Project (VGP)</a><span>We develop Galaxy workflows for assembling and evaluating reference genomes across vertebrate species.</span></li>
+<li><a href="https://biodigs.org/">BioDiversity and Informatics for Genomics Scholars (BioDIGS)</a><span>Collaborative soil metagenomics research and genomics education across institutions.</span></li>
+</ul>
+<h4>At Johns Hopkins University</h4>
+<ul>
+<li><a href="https://ccb.jhu.edu/">The Center for Computational Biology</a><span>Computational methods for genomics, genetics, and sequencing data analysis.</span></li>
+<li><a href="https://ai.jhu.edu/">Data Science and AI Institute</a><span>Interdisciplinary research and education in data science, machine learning, and AI.</span></li>
+<li><a href="https://epigenome.jhu.edu/">Epigenome Sciences Cluster</a><span>We study how chemical modifications to DNA relate to gene activity.</span></li>
+<li><a href="https://bdp.jhu.edu/dsai-bdp-clusters/">Powering Biomedical Discovery with Data Science and AI for Genomics</a><span>We bring computational and experimental approaches together to predict how genetic variants affect human health.</span></li>
+</ul>
+<a class="back" href="#research">Back to overview ↑</a>
 </section>
 <footer>
 <h3>Funding</h3>

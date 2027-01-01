@@ -52,11 +52,11 @@ li span{max-width:92ch}
 
 .publications .archive-layout{grid-template-columns:200px minmax(0,1fr)}
 .publications .years .year-divider{border-top:1px solid #cadde6;margin-top:12px;padding:14px 12px 7px}
-.publications li:not([hidden]){display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:center;padding:17px 12px}
-.publications .preview{display:grid;grid-template-columns:minmax(0,1fr) 60px;align-items:center;gap:20px}
+.publications li:not([hidden]){display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:center;padding:11px 12px}
+.publications .preview{display:grid;grid-template-columns:minmax(0,1fr) 80px;align-items:center;gap:20px}
 .publications .scholar-link{display:inline-block;margin-top:8px}
 .paper-number{font-size:14px;color:#557086;font-variant-numeric:tabular-nums}
-.publications img{width:60px;height:80px;object-fit:contain}
+.publications img{width:80px;height:92px;object-fit:contain}
 .reference{font-size:15px;color:#425d72;margin-top:5px}
 @media(max-width:720px){
   .publications .years{display:none}
