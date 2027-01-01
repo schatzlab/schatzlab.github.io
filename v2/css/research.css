@@ -55,16 +55,16 @@ figcaption{padding:12px 18px;font-size:15px;line-height:1.45}
 @media(max-width:420px){.cover-pair{--pair-gap:8px;padding:8px}}
 .papers{grid-column:1/-1;margin-top:26px}
 .back{display:block;width:fit-content;margin:18px 0 0 auto;font-size:15px}
-footer{padding:26px 30px;background:#fbf3e2;border-top:2px solid #e0c38b}
+footer{padding:26px 30px;background:#eaeef1;border-top:2px solid #b8c6d0}
 footer h3{margin:0}
 footer p{margin:8px 0 0}
 /* Linked funder marks with a consistent backdrop and responsive wrapping. */
 .funding-logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:12px;margin-top:16px}
-.funding-logos a{display:flex;align-items:center;justify-content:center;height:86px;min-width:0;padding:8px;background:#fff;border:1px solid #e5d6b5;border-radius:6px;box-sizing:border-box}
+.funding-logos a{display:flex;align-items:center;justify-content:center;height:86px;min-width:0;padding:8px;background:#fff;border:1px solid #c7d1d9;border-radius:6px;box-sizing:border-box}
 .funding-logos img{display:block;width:100%;height:100%;object-fit:contain}
 .funding-logos .funding-sloan{background:#003c5b}
 .funding-logos .funding-mark{background:#19354c}
-.funding-logos a:is(:hover,:focus-visible){border-color:#8a6016;outline-offset:2px}
+.funding-logos a:is(:hover,:focus-visible){border-color:#526d82;outline-offset:2px}
 h4{font:22px Georgia,serif;color:#103859;margin:0}
 ul{display:grid;grid-template-columns:1fr 1fr;column-gap:5%;margin:10px 0 0;list-style:none;padding:0}
 li{border-top:1px solid #e0e9ed;font-size:15px;line-height:1.4;padding:10px 0}
