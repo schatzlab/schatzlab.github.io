@@ -47,9 +47,10 @@ figcaption{padding:12px 18px;font-size:15px;line-height:1.45}
 .cover-pair{--pair-gap:12px;--pair-aspect:1.520766;container-type:inline-size;display:grid;grid-template-columns:minmax(0,min(calc(350px * var(--cover-aspect)),calc((100% - var(--pair-gap)) * var(--cover-aspect) / var(--pair-aspect)))) minmax(0,1fr);align-items:center;gap:var(--pair-gap);padding:12px}
 .cover-pair a{display:block;min-width:0}
 .cover-pair img{padding:0;height:min(350px,calc((100cqw - var(--pair-gap)) / var(--pair-aspect)));max-height:350px;object-fit:contain}
-/* Fill the cover height for the requested SK-BR-3 and Galaxy images. */
-#human .cover-pair a:last-child img,#platforms .cover-pair a:last-child img{object-fit:fill;margin-inline:auto}
-#human .cover-pair a:last-child img{width:min(100%,calc(min(350px,(100cqw - var(--pair-gap)) / var(--pair-aspect)) * 1.38412))}
+/* Fill the available figure area for the rotated ape-genome visual. */
+#assembly .cover-pair a:last-child img{object-fit:fill}
+/* Fill the cover height for the requested Galaxy image. */
+#platforms .cover-pair a:last-child img{object-fit:fill;margin-inline:auto}
 #platforms .cover-pair a:last-child img{width:min(100%,calc(min(350px,(100cqw - var(--pair-gap)) / var(--pair-aspect)) * 0.773168))}
 @media(max-width:420px){.cover-pair{--pair-gap:8px;padding:8px}}
 .papers{grid-column:1/-1;margin-top:26px}
@@ -57,6 +58,13 @@ figcaption{padding:12px 18px;font-size:15px;line-height:1.45}
 footer{padding:26px 30px;background:#fbf3e2;border-top:2px solid #e0c38b}
 footer h3{margin:0}
 footer p{margin:8px 0 0}
+/* Linked funder marks with a consistent backdrop and responsive wrapping. */
+.funding-logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:12px;margin-top:16px}
+.funding-logos a{display:flex;align-items:center;justify-content:center;height:86px;min-width:0;padding:8px;background:#fff;border:1px solid #e5d6b5;border-radius:6px;box-sizing:border-box}
+.funding-logos img{display:block;width:100%;height:100%;object-fit:contain}
+.funding-logos .funding-sloan{background:#003c5b}
+.funding-logos .funding-mark{background:#19354c}
+.funding-logos a:is(:hover,:focus-visible){border-color:#8a6016;outline-offset:2px}
 h4{font:22px Georgia,serif;color:#103859;margin:0}
 ul{display:grid;grid-template-columns:1fr 1fr;column-gap:5%;margin:10px 0 0;list-style:none;padding:0}
 li{border-top:1px solid #e0e9ed;font-size:15px;line-height:1.4;padding:10px 0}
@@ -114,3 +122,15 @@ footer{padding:22px 18px}
 .logo-list li>.entry-logo-link{grid-column:1;grid-row:1/5;align-self:start;display:block;width:92px;height:62px;background:#fff;border:1px solid #e5d6b5;border-radius:6px;padding:5px;box-sizing:border-box}
 .logo-list .entry-logo{display:block;width:100%;height:100%;object-fit:contain;background:transparent;padding:0}
 .logo-list li>:not(.entry-logo-link){grid-column:2}
+
+/* Reuse archive paper thumbnails alongside the selected publication citations. */
+.selected-papers li{display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;align-items:center}
+.selected-papers .paper-thumbnail{display:block;width:80px;height:80px}
+.selected-papers .paper-thumbnail img{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:420px){
+.selected-papers li{grid-template-columns:52px minmax(0,1fr);gap:10px}
+.selected-papers .paper-thumbnail{width:52px;height:64px}
+}
+
+/* The university uses a reversed wordmark; retain its original contrast. */
+.training-list li>.entry-logo-dark{background:#002d72}
