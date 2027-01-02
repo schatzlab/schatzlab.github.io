@@ -123,6 +123,8 @@ footer{padding:22px 18px}
 .logo-list .entry-logo{display:block;width:100%;height:100%;object-fit:contain;background:transparent;padding:0}
 .logo-list li>:not(.entry-logo-link){grid-column:2}
 
+.funding-logos .bdp-logo,.logo-list li>.bdp-logo{padding:0;overflow:hidden;background:#60197b}
+
 /* Reuse archive paper thumbnails alongside the selected publication citations. */
 .selected-papers li{display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;align-items:center}
 .selected-papers .paper-thumbnail{display:block;width:80px;height:80px}

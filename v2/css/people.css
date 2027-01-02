@@ -2,7 +2,15 @@
 .directory-head,.jump{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
 .directory-head{justify-content:space-between}
 .directory input{width:min(100%,300px);border:1px solid #bad1dd;border-radius:6px;padding:10px 12px;font:inherit;font-size:16px;color:#103656}
-.directory .lab-gallery{display:grid;gap:12px;padding:22px 0 0}
+.directory .lab-gallery{
+  display:grid;
+  gap:12px;
+  margin:22px clamp(4px,2vw,32px) 26px;
+  padding:clamp(10px,1.4vw,18px);
+  border:1px solid #cadde6;
+  border-radius:10px;
+  background:#f4f8fa;
+}
 .lab-gallery-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:center}
 /* Size the second row by the photos' aspect ratios to keep the full groups in view. */
 .lab-gallery-row:nth-child(2){grid-template-columns:1.33fr 1.83fr 1.33fr 2.77fr}

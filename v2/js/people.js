@@ -10,20 +10,21 @@ function link(label, url) {
   return a;
 }
 
-function profile(person) {
+function profile(person, isCurrent) {
   const card = node("li");
   const info = node("div");
+  const profileUrl = person.website || person.url || person.linkedin || person.scholar || person.github;
   const name = node("h4");
-  name.append(person.url ? link(person.name, person.url) : person.name);
+  name.append(profileUrl ? link(person.name, profileUrl) : person.name);
   info.append(name);
   if (person.photo) {
     const img = node("img");
     img.alt = "";
     img.loading = "lazy";
     img.src = "../images/people/" + person.photo;
-    const portrait = person.url ? link("", person.url) : node("span");
+    const portrait = profileUrl ? link("", profileUrl) : node("span");
     portrait.className = "portrait";
-    if (person.url) portrait.setAttribute("aria-label", "Profile of " + person.name);
+    if (profileUrl) portrait.setAttribute("aria-label", "Profile of " + person.name);
     portrait.append(img);
     card.append(portrait);
   } else {
@@ -39,8 +40,28 @@ function profile(person) {
   } else role.textContent = person.role;
   info.append(role);
   if (person.bio) info.append(node("p", person.bio));
-  if (person.office) {
-    const office = node("p", person.office);
+  const office = node("p", person.office);
+  if (isCurrent) {
+    const homepage = person.url?.startsWith("https://www.linkedin.com/in/")
+      ? person.url
+      : person.website;
+    const homepageLabel = homepage && /^(?:https?:\/\/)(?:[\w-]+\.)?linkedin\.com\//i.test(homepage)
+      ? "LinkedIn"
+      : "Website";
+    for (const [label, url] of [
+      [homepageLabel, homepage],
+      ["LinkedIn", person.linkedin === homepage ? null : person.linkedin],
+      ["GitHub", person.github],
+      ["Scholar", person.scholar],
+    ]) {
+      if (!url) continue;
+      if (office.hasChildNodes()) office.append(" | ");
+      const profileLink = link(label, url);
+      profileLink.setAttribute("aria-label", person.name + " — " + label);
+      office.append(profileLink);
+    }
+  }
+  if (office.hasChildNodes()) {
     office.className = "office";
     info.append(office);
   }
@@ -57,7 +78,7 @@ const sections = [];
 for (const [id, roster] of Object.entries(people)) {
   const section = document.getElementById(id);
   const list = node("ul");
-  list.append(...roster.map(profile));
+  list.append(...roster.map(person => profile(person, id !== "alumni")));
   section.append(list);
   sections.push({section, list, jump: document.querySelector('.jump a[href="#' + id + '"]')});
 }
