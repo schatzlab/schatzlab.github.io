@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Collaboration network | Schatz Lab</title>
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/network.css?v=3">
+<script defer src="../../data/world.js"></script>
+<script defer src="../../data/network.js"></script>
+<script defer src="../../js/network.js?v=2"></script>
+</head>
+<body>
+<script src="../../js/header.js"></script>
+<main class="wrap">
+<a href="../index.html">← Publications</a>
+<div class="headline"><h2>Collaboration network</h2><div id="counts"></div></div>
+<form id="filters">
+<label>Show<select id="group"><option value="all" selected>All authors</option><option value="faculty">Collaboration network</option><option value="corresponding">Corresponding authors</option><option value="frequent">3+ shared papers</option></select></label>
+<label>Connections<select id="edges"><option value="all">Shared publications</option><option value="direct">Direct to Schatz</option></select></label>
+<label>Color by<select id="color"><option>Project</option><option>Papers</option><option>First year</option><option>Region</option></select></label>
+<label>Project<select id="project"><option value="">All projects</option></select></label>
+<label>View<select id="region"><option>World</option><option>North America</option><option>Europe</option><option>Asia</option><option>Oceania</option><option>Africa</option><option>South America</option></select></label>
+<label>From<select id="start"></select></label><label>Through<select id="end"></select></label>
+<button type="button" id="play">▶ Play</button>
+<label class="check"><input id="preprints" type="checkbox" checked> Preprints</label>
+<button type="reset">Reset</button>
+</form>
+<figure>
+<div id="stage"><canvas id="map" aria-label="World map of coauthors. Browse people and papers below."></canvas>
+<div id="zoom"><button aria-label="Zoom in" id="plus">+</button><button aria-label="Zoom out" id="minus">−</button></div>
+<div id="tip" hidden></div></div>
+<div id="legend"></div>
+</figure>
+<p class="hint">Select a dot to explore a location. Drag to pan. Larger dots represent more shared papers and thicker lines indicate more collaborations. Colors show the leading category at each location.</p>
+<section class="directory">
+<div><input type="search" id="search" aria-label="Find people or institutions" placeholder="Search people or institutions">
+<div id="summary"><span id="peopleCount"></span> · <button type="button" id="unlocated" aria-controls="names"></button></div><div id="names"></div></div>
+<div id="details" aria-live="polite"></div>
+</section>
+<details><summary>How to read this map</summary>
+<p>The map opens with All authors selected. The Collaboration network filter includes all contributors to the 2022, 2024 and 2026 Galaxy NAR updates and the 2022 GDSCN Genome Research paper, plus corresponding authors and selected collaborators across the collection. Where correspondence is unavailable, the last listed contributor is marked provisional. Current and former Schatz Lab coauthors are included in every author group. Project assignments are approximate.</p>
+<p>The latest view uses current affiliations where known. Earlier views use the most recent publication affiliation through the selected year. Unlocated authors remain in the directory. Lines connect people listed on the same paper, grouped by location. A shared consortium credit does not establish direct personal contact. Counts include the selected papers and preprints with available author data.</p>
+<p>Data from <a href="https://europepmc.org/">Europe PMC</a> and <a href="https://openalex.org/">OpenAlex</a>. Geography from <a href="https://www.naturalearthdata.com/">Natural Earth</a>.</p></details>
+</main></body></html>

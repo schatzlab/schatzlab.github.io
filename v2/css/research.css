@@ -1,5 +1,13 @@
 main{margin-inline:var(--gutter);padding:36px 0}
 .lead{font-size:22px}
+.research-intro{display:grid;grid-template-columns:1fr 40%;gap:3%}
+.research-intro .intro{margin-bottom:0}
+.research-intro img{display:block;width:100%;height:auto;border:1px solid #cadde6;border-radius:9px;cursor:zoom-in}
+/* Let the copy set the row height without stretching the artwork. */
+@media(min-width:1051px){
+.research-intro a{position:relative}
+.research-intro img{position:absolute;top:0;right:0;width:auto;max-width:100%;max-height:100%}
+}
 .biology{--accent:#146353;--tint:#e5f4ec}
 .informatics{--accent:#164c7d;--tint:#e6f1fb}
 .community{--accent:#8a6016;--tint:#fbf2dc}
@@ -11,7 +19,9 @@ main{margin-inline:var(--gutter);padding:36px 0}
 .areas a{position:relative;padding:17px 16px 17px 86px;border-top:1px solid #cadde6;color:#263e51;font-size:15px;line-height:1.45;font-weight:400}
 .areas strong{display:block;color:var(--accent);font-size:18px;margin-bottom:3px}
 .areas a:hover,.areas a:focus-visible{background:white;text-decoration:none;outline-offset:-3px}
-.areas a:hover strong{text-decoration:underline}
+.areas a::after{content:"";position:absolute;right:9px;bottom:9px;border-block:5px solid transparent;border-left:7px solid var(--accent);opacity:.45}
+.areas a:is(:hover,:focus-visible)::after{opacity:.85}
+.areas a:is(:hover,:focus-visible) strong{text-decoration:underline}
 .areas a::before{content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:58px;height:58px;background:url(../images/research.webp) var(--icon) / 400% 200% no-repeat;mix-blend-mode:multiply}
 .areas a[href="#training"],#training{--thumb:url(../images/highlights/gbcc-2025-group.webp)}
 .areas a[href="#collaborators"],#collaborators{--thumb:url(../images/world.svg)}
@@ -79,6 +89,10 @@ li span{display:block;font-size:14px;color:#52697c;margin-top:3px}
 .areas>div{display:block}
 .areas>div+div{border:0}
 .areas a{display:block;min-height:86px}
+}
+@media(max-width:1050px){
+.research-intro{grid-template-columns:1fr;gap:18px}
+.research-intro a{width:min(100%,540px);justify-self:center}
 }
 @media(max-width:800px){
 section,section:nth-of-type(even){display:block;padding:12px 16px}

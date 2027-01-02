@@ -1,6 +1,11 @@
 // Use YYYY-MM-DD dates. The five most recent entries appear on the homepage.
 const news = [
   {
+    "date": "2026-12-16",
+    "title": "Congratulations to Kavya Vaddadi for defending her PhD!",
+    "url": "https://www.linkedin.com/in/kavya-vaddadi-75385022/"
+  },
+  {
     "date": "2026-11-20",
     "title": "Congratulations to Alex Sweeten for defending his PhD!",
     "url": "https://www.linkedin.com/in/alex-sweeten/"
