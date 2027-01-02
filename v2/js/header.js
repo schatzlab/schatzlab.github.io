@@ -5,7 +5,7 @@
   const container = document.createElement("div");
   container.innerHTML = `<header>
 <div class="artwork" id="panagram2" aria-hidden="true"></div>
-<div class="wrap"><h1>Schatz Lab</h1><div>Genomics | Informatics | Platforms</div>
+<div class="wrap"><h1>Schatz Lab</h1><div>Genomics, Informatics, and Systems Across the Tree of Life</div>
 <p class="affiliation">Departments of Computer Science and Biology, <span>Johns Hopkins University</span></p></div>
 </header>
 <nav><div class="wrap">
