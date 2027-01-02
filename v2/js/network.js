@@ -92,7 +92,7 @@
       swatch.style.background=swatchColor(c);
       item.prepend(swatch);
     }
-    $('counts').textContent=[countLabel(members.size,'author'),countLabel(unique(mapped.map(a=>a.place)).length,'institution'),
+    $('counts').textContent=[countLabel(members.size,'author'),countLabel(unique(mapped.filter(a=>places[a.place][0]).map(a=>a.place)).length,'institution'),
       countLabel(unique(mapped.map(a=>places[a.place][2])).length,'country','countries'),countLabel(works.length,'work')].join('  ·  ');
     highlight=false;selected=cluster=hover=null;
     $('tip').hidden=true;
@@ -184,7 +184,7 @@
     if (cluster) el('button','Show all locations',$('names')).onclick=()=>{cluster=null;directory();};
     for (const a of items) {
       const button=el('button',a.name+' · '+a.list.length,$('names'));
-      el('span',a.place?places[a.place][0]:'Location unavailable',button);
+      el('span',a.place?(places[a.place][0] || places[a.place][1]):'Location unavailable',button);
       button.onclick=()=>show(a);
     }
     show(items.includes(selected)?selected:items[0],Boolean(cluster || q));

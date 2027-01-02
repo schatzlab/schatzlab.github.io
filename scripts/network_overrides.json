@@ -1,0 +1,1534 @@
+{
+  "aliases": {
+    "Sam Kovaka": "Samuel Kovaka",
+    "Mike Sauria": "Michael Sauria",
+    "Katie Jenike": "Katharine Jenike",
+    "Greg Vurture": "Gregory Vurture",
+    "Mitch Bekritsky": "Mitchell Bekritsky",
+    "Natalie Kucher": "Nataliya Kucher",
+    "Alex Ostrovsky": "Alexander Ostrovsky",
+    "Sam Guerler": "Aysam Guerler",
+    "T. Rhyker Ranallo-Benavidez": "Rhyker Ranallo-Benavidez"
+  },
+  "include": [
+    "Anton Nekrutenko",
+    "Jeremy Goecks",
+    "Daniel Blankenberg",
+    "Björn Grüning",
+    "James Taylor",
+    "Gareth Price",
+    "Wolfgang Maier",
+    "Rosa Alcazar",
+    "Ray Enke",
+    "Kamal Chowdhury",
+    "Joslynn Lee",
+    "Joseph Graves",
+    "Michele Nishiguchi",
+    "Jennifer Kerr",
+    "Youping Deng",
+    "Jeffrey Leek",
+    "Michael Campbell",
+    "Siddharth Pratap",
+    "Nikolaos Tsotakos",
+    "Melanie Melendrez-Vallard",
+    "Edu Suarez-Martinez",
+    "Shazia Hakim",
+    "Janna Fierst",
+    "Robert Meller",
+    "Sourav Roy",
+    "Alexa Sawa",
+    "Raffi Manjikian",
+    "Xianfa Xie"
+  ],
+  "current_locations": {
+    "A5086869042": "I145311948"
+  },
+  "locations": {
+    "michellesavage": "I145311948",
+    "nataliewhitakerallen": "I145311948",
+    "A5086022732": "EMBLEuropeanBioinformaticsInstituteHinxton",
+    "A5088192191": "EMBLEuropeanBioinformaticsInstituteHinxton",
+    "A5057291575": "I859038795",
+    "A5048253009": "I66946132"
+  },
+  "projects": {
+    "201": "BioDIGS",
+    "161": "GDSCN",
+    "P15": "Informatics",
+    "P5": "Informatics",
+    "P3": "Informatics",
+    "208": "Informatics",
+    "207": "Informatics",
+    "205": "Informatics",
+    "203": "Informatics",
+    "199": "Informatics",
+    "196": "Informatics",
+    "189": "Informatics",
+    "188": "Informatics",
+    "186": "Informatics",
+    "184": "Informatics",
+    "169": "Informatics",
+    "167": "Informatics",
+    "165": "Informatics",
+    "164": "Informatics",
+    "162": "T2T/HPRC",
+    "160": "Informatics",
+    "149": "Informatics",
+    "147": "Informatics",
+    "146": "Informatics",
+    "144": "Informatics",
+    "139": "Informatics",
+    "133": "Informatics",
+    "132": "Informatics",
+    "131": "Informatics",
+    "130": "Informatics",
+    "128": "Informatics",
+    "125": "Informatics",
+    "122": "Informatics",
+    "119": "Informatics",
+    "117": "Informatics",
+    "116": "Informatics",
+    "114": "Informatics",
+    "111": "Informatics",
+    "110": "Informatics",
+    "106": "Informatics",
+    "98": "Informatics",
+    "96": "Informatics",
+    "95": "Informatics",
+    "92": "Informatics",
+    "90": "Informatics",
+    "89": "Informatics",
+    "88": "Informatics",
+    "86": "Informatics",
+    "82": "Informatics",
+    "81": "Informatics",
+    "79": "Informatics",
+    "77": "Informatics",
+    "72": "Informatics",
+    "71": "Informatics",
+    "69": "Informatics",
+    "67": "Informatics",
+    "63": "Informatics",
+    "60": "Informatics",
+    "58": "Informatics",
+    "57": "Informatics",
+    "54": "Informatics",
+    "52": "Informatics",
+    "43": "Informatics",
+    "42": "Informatics",
+    "40": "Informatics",
+    "35": "Informatics",
+    "34": "Informatics",
+    "32": "Informatics",
+    "30": "Informatics",
+    "29": "Informatics",
+    "25": "Informatics",
+    "21": "Informatics",
+    "20": "Informatics",
+    "19": "Informatics",
+    "16": "Informatics",
+    "13": "Informatics",
+    "10": "Informatics",
+    "9": "Informatics",
+    "4": "Informatics",
+    "1": "Informatics",
+    "P12": "T2T/HPRC",
+    "P11": "T2T/HPRC",
+    "206": "T2T/HPRC",
+    "197": "T2T/HPRC",
+    "181": "T2T/HPRC",
+    "179": "T2T/HPRC",
+    "175": "T2T/HPRC",
+    "173": "T2T/HPRC",
+    "156": "T2T/HPRC",
+    "155": "T2T/HPRC",
+    "154": "T2T/HPRC",
+    "153": "T2T/HPRC",
+    "152": "T2T/HPRC",
+    "P18": "Human Genetics",
+    "P17": "Human Genetics",
+    "P13": "Human Genetics",
+    "P8": "Human Genetics",
+    "P6": "Human Genetics",
+    "P2": "Human Genetics",
+    "202": "Human Genetics",
+    "195": "Human Genetics",
+    "187": "Human Genetics",
+    "182": "Human Genetics",
+    "178": "Human Genetics",
+    "174": "Human Genetics",
+    "168": "Human Genetics",
+    "159": "Human Genetics",
+    "150": "Human Genetics",
+    "145": "Human Genetics",
+    "134": "Human Genetics",
+    "129": "Human Genetics",
+    "127": "Human Genetics",
+    "123": "Human Genetics",
+    "112": "Human Genetics",
+    "59": "Human Genetics",
+    "37": "Human Genetics",
+    "P9": "Animal Genomics",
+    "193": "Animal Genomics",
+    "176": "Animal Genomics",
+    "141": "Animal Genomics",
+    "136": "Animal Genomics",
+    "107": "Animal Genomics",
+    "102": "Animal Genomics",
+    "101": "Animal Genomics",
+    "99": "Animal Genomics",
+    "75": "Animal Genomics",
+    "74": "Animal Genomics",
+    "68": "Animal Genomics",
+    "66": "Animal Genomics",
+    "56": "Animal Genomics",
+    "28": "Animal Genomics",
+    "27": "Animal Genomics",
+    "17": "Animal Genomics",
+    "8": "Animal Genomics",
+    "7": "Animal Genomics",
+    "5": "Animal Genomics",
+    "198": "Microbiome",
+    "170": "Microbiome",
+    "142": "Microbiome",
+    "138": "Microbiome",
+    "137": "Microbiome",
+    "118": "Microbiome",
+    "109": "Microbiome",
+    "103": "Microbiome",
+    "94": "Microbiome",
+    "78": "Microbiome",
+    "64": "Microbiome",
+    "53": "Microbiome",
+    "33": "Microbiome",
+    "31": "Microbiome",
+    "23": "Microbiome",
+    "18": "Microbiome",
+    "15": "Microbiome",
+    "12": "Microbiome",
+    "6": "Microbiome",
+    "3": "Microbiome",
+    "2": "Microbiome",
+    "171": "Plants",
+    "120": "Plants",
+    "91": "Plants",
+    "80": "Plants",
+    "55": "Plants",
+    "87": "Cancer"
+  },
+  "duplicates": {},
+  "identifiers": {
+    "4": "10.1186/gb-2007-8-3-r34",
+    "29": "10.1186/gb-2010-11-11-r116",
+    "138": "10.1172/jci.insight.144350",
+    "123": "10.1038/s41587-020-0538-8",
+    "P7": "10.64898/2026.02.20.707063"
+  },
+  "places": {
+    "BYU": [
+      "Brigham Young University",
+      "Provo",
+      "United States",
+      -111.65,
+      40.25
+    ],
+    "NYSAES": [
+      "Cornell University, NYSAES",
+      "Geneva",
+      "United States",
+      -77.01,
+      42.88
+    ],
+    "TIGR": [
+      "The Institute for Genomic Research",
+      "Rockville",
+      "United States",
+      -77.15,
+      39.09
+    ],
+    "GB": [
+      "Genome Biology",
+      "London",
+      "United Kingdom",
+      -0.12,
+      51.51
+    ],
+    "CYFRONETAGHKrakw": [
+      "CYFRONET AGH",
+      "Kraków",
+      "Poland",
+      19.92,
+      50.07
+    ],
+    "AustralianBioCommonsMelbourne": [
+      "Australian BioCommons",
+      "Melbourne",
+      "Australia",
+      144.96,
+      -37.8
+    ],
+    "CESNETPrague": [
+      "CESNET",
+      "Prague",
+      "Czechia",
+      14.42,
+      50.08
+    ],
+    "ClermontAuvergneUniversityClermontFerrand": [
+      "Clermont Auvergne University",
+      "Clermont-Ferrand",
+      "France",
+      3.09,
+      45.78
+    ],
+    "CleverCanarySantaCruz": [
+      "Clever Canary",
+      "Santa Cruz",
+      "United States",
+      -122.03,
+      36.97
+    ],
+    "EPFLLausanne": [
+      "EPFL",
+      "Lausanne",
+      "Switzerland",
+      6.57,
+      46.52
+    ],
+    "EMBLHeidelberg": [
+      "EMBL",
+      "Heidelberg",
+      "Germany",
+      8.71,
+      49.4
+    ],
+    "EMBLEuropeanBioinformaticsInstituteHinxton": [
+      "EMBL European Bioinformatics Institute",
+      "Hinxton",
+      "United Kingdom",
+      0.18,
+      52.08
+    ],
+    "ErasmusMedicalCenterRotterdam": [
+      "Erasmus Medical Center",
+      "Rotterdam",
+      "Netherlands",
+      4.47,
+      51.91
+    ],
+    "ForschungszentrumJlichBielefeld": [
+      "Forschungszentrum Jülich",
+      "Bielefeld",
+      "Germany",
+      8.53,
+      52.03
+    ],
+    "FreieUniversittBerlinBerlin": [
+      "Freie Universität Berlin",
+      "Berlin",
+      "Germany",
+      13.29,
+      52.45
+    ],
+    "FrenchArmedForcesBiomedicalResearchInstituteBrtignysurOrge": [
+      "French Armed Forces Biomedical Research Institute",
+      "Brétigny-sur-Orge",
+      "France",
+      2.31,
+      48.61
+    ],
+    "FrenchInstituteofBioinformaticsVillejuif": [
+      "French Institute of Bioinformatics",
+      "Villejuif",
+      "France",
+      2.36,
+      48.79
+    ],
+    "FrenchMuseumofNaturalHistoryConcarneau": [
+      "French Museum of Natural History",
+      "Concarneau",
+      "France",
+      -3.92,
+      47.87
+    ],
+    "InstituteofBiomembranesandBioenergeticsBari": [
+      "Institute of Biomembranes and Bioenergetics",
+      "Bari",
+      "Italy",
+      16.87,
+      41.12
+    ],
+    "IonescoIssylesMoulineaux": [
+      "Ionesco",
+      "Issy-les-Moulineaux",
+      "France",
+      2.27,
+      48.82
+    ],
+    "IRISARennes": [
+      "IRISA",
+      "Rennes",
+      "France",
+      -1.68,
+      48.11
+    ],
+    "LeidenUniversityMedicalCenterLeiden": [
+      "Leiden University Medical Center",
+      "Leiden",
+      "Netherlands",
+      4.48,
+      52.17
+    ],
+    "LS2NNantes": [
+      "LS2N",
+      "Nantes",
+      "France",
+      -1.55,
+      47.22
+    ],
+    "MusumnationaldHistoirenaturelleRennes": [
+      "Muséum national d’Histoire naturelle",
+      "Rennes",
+      "France",
+      -1.68,
+      48.11
+    ],
+    "INRAEClermontFerrand": [
+      "INRAE",
+      "Clermont-Ferrand",
+      "France",
+      3.09,
+      45.78
+    ],
+    "NewEnglandBiolabsIpswich": [
+      "New England Biolabs",
+      "Ipswich",
+      "United States",
+      -70.84,
+      42.68
+    ],
+    "QueenslandCyberInfrastructureFoundationBrisbane": [
+      "Queensland Cyber Infrastructure Foundation",
+      "Brisbane",
+      "Australia",
+      153.02,
+      -27.47
+    ],
+    "SciensanoBrussels": [
+      "Sciensano",
+      "Brussels",
+      "Belgium",
+      4.35,
+      50.85
+    ],
+    "SURFUtrecht": [
+      "SURF",
+      "Utrecht",
+      "Netherlands",
+      5.12,
+      52.09
+    ],
+    "SwissNationalDataandServiceCenterfortheHumanitiesBasel": [
+      "Swiss National Data and Service Center for the Humanities",
+      "Basel",
+      "Switzerland",
+      7.59,
+      47.56
+    ],
+    "UniversityofMelbourneMelbourne": [
+      "University of Melbourne",
+      "Melbourne",
+      "Australia",
+      144.96,
+      -37.8
+    ],
+    "UniversitdeRouenNormandieRouen": [
+      "Université de Rouen Normandie",
+      "Rouen",
+      "France",
+      1.1,
+      49.44
+    ],
+    "UniversityofBirminghamBirmingham": [
+      "University of Birmingham",
+      "Birmingham",
+      "United Kingdom",
+      -1.93,
+      52.45
+    ],
+    "UniversityofIsfahanIsfahan": [
+      "University of Isfahan",
+      "Isfahan",
+      "Iran",
+      51.67,
+      32.65
+    ],
+    "UniversityofLjubljanaLjubljana": [
+      "University of Ljubljana",
+      "Ljubljana",
+      "Slovenia",
+      14.51,
+      46.06
+    ],
+    "UniversityofMontpellierSavignysurOrge": [
+      "University of Montpellier",
+      "Savigny-sur-Orge",
+      "France",
+      2.35,
+      48.68
+    ],
+    "VIBGhent": [
+      "VIB",
+      "Ghent",
+      "Belgium",
+      3.72,
+      51.05
+    ],
+    "AARNetBrisbane": [
+      "AARNet",
+      "Brisbane",
+      "Australia",
+      153.02,
+      -27.47
+    ],
+    "CNRSDataTerraBrest": [
+      "CNRS Data Terra",
+      "Brest",
+      "France",
+      -4.49,
+      48.39
+    ],
+    "GalaxyProjectSydney": [
+      "Galaxy Project",
+      "Sydney",
+      "Australia",
+      151.21,
+      -33.87
+    ],
+    "IGEPPRennes": [
+      "IGEPP",
+      "Rennes",
+      "France",
+      -1.68,
+      48.11
+    ],
+    "InstituteforPlantCellularandMolecularBiologyValencia": [
+      "Institute for Plant Cellular and Molecular Biology",
+      "Valencia",
+      "Spain",
+      -0.38,
+      39.47
+    ],
+    "AnacondaAustin": [
+      "Anaconda",
+      "Austin",
+      "United States",
+      -97.74,
+      30.27
+    ],
+    "BCCentreforDiseaseControlVancouver": [
+      "BC Centre for Disease Control",
+      "Vancouver",
+      "Canada",
+      -123.12,
+      49.27
+    ],
+    "CRS4Pula": [
+      "CRS4",
+      "Pula",
+      "Italy",
+      9.0,
+      39.0
+    ],
+    "IOCBPraguePrague": [
+      "IOCB Prague",
+      "Prague",
+      "Czechia",
+      14.42,
+      50.08
+    ],
+    "GalaxyEmeritusSydney": [
+      "Galaxy Emeritus",
+      "Sydney",
+      "Australia",
+      151.21,
+      -33.87
+    ],
+    "UniversityofCapeTownCapeTown": [
+      "University of Cape Town",
+      "Cape Town",
+      "South Africa",
+      18.46,
+      -33.96
+    ],
+    "UniversitGrenobleAlpesGrenoble": [
+      "Université Grenoble Alpes",
+      "Grenoble",
+      "France",
+      5.73,
+      45.19
+    ],
+    "VrijeUniversiteitAmsterdamAmsterdam": [
+      "Vrije Universiteit Amsterdam",
+      "Amsterdam",
+      "Netherlands",
+      4.87,
+      52.33
+    ],
+    "USFishandWildlifeServiceOnalaska": [
+      "US Fish and Wildlife Service",
+      "Onalaska",
+      "United States",
+      -91.24,
+      43.88
+    ],
+    "UniversityofHawaiiatManoaHonolulu": [
+      "University of Hawaii at Manoa",
+      "Honolulu",
+      "United States",
+      -157.82,
+      21.3
+    ],
+    "SmithsonianNationalMuseumofNaturalHistoryWashington": [
+      "Smithsonian National Museum of Natural History",
+      "Washington",
+      "United States",
+      -77.03,
+      38.89
+    ],
+    "FredHutchinsonCancerResearchCenterSeattle": [
+      "Fred Hutchinson Cancer Research Center",
+      "Seattle",
+      "United States",
+      -122.33,
+      47.63
+    ],
+    "UniversidadAnaGMndezCarolina": [
+      "Universidad Ana G. Méndez",
+      "Carolina",
+      "United States",
+      -66.0,
+      18.41
+    ],
+    "UniversityofPuertoRicoatAguadillaAguadilla": [
+      "University of Puerto Rico at Aguadilla",
+      "Aguadilla",
+      "United States",
+      -67.14,
+      18.5
+    ],
+    "UniversityofTexasatElPasoElPaso": [
+      "University of Texas at El Paso",
+      "El Paso",
+      "United States",
+      -106.51,
+      31.77
+    ],
+    "MontgomeryCollegeRockville": [
+      "Montgomery College",
+      "Rockville",
+      "United States",
+      -77.16,
+      39.1
+    ],
+    "MontgomeryCollegeGermantownGermantown": [
+      "Montgomery College Germantown",
+      "Germantown",
+      "United States",
+      -77.24,
+      39.18
+    ],
+    "UniversityofPuertoRicoatPoncePonce": [
+      "University of Puerto Rico at Ponce",
+      "Ponce",
+      "United States",
+      -66.61,
+      18.0
+    ],
+    "CarnegieInstitutionBaltimore": [
+      "Carnegie Institution",
+      "Baltimore",
+      "United States",
+      -76.62,
+      39.33
+    ],
+    "FlatheadValleyCommunityCollegeKalispell": [
+      "Flathead Valley Community College",
+      "Kalispell",
+      "United States",
+      -114.32,
+      48.23
+    ],
+    "NevadaStateCollegeHenderson": [
+      "Nevada State College",
+      "Henderson",
+      "United States",
+      -114.94,
+      35.99
+    ],
+    "ArboretumMA": [
+      "Arboretum LifeSciences",
+      "Cambridge",
+      "United States",
+      -71.09,
+      42.36
+    ],
+    "MatchElche": [
+      "MATCH biosystems",
+      "Elche",
+      "Spain",
+      -0.7,
+      38.27
+    ],
+    "KataraDoha": [
+      "Katara Biodiversity Genomics Program",
+      "Doha",
+      "Qatar",
+      51.53,
+      25.36
+    ],
+    "CBMTMoscow": [
+      "Center for Bio- and Medical Technologies",
+      "Moscow",
+      "Russia",
+      37.62,
+      55.75
+    ],
+    "CharlesRiverAU": [
+      "Charles River Laboratories Australia",
+      "Kilsyth",
+      "Australia",
+      145.31,
+      -37.8
+    ],
+    "VelseraMA": [
+      "Velsera",
+      "Charlestown",
+      "United States",
+      -71.06,
+      42.38
+    ],
+    "InformedMindsCA": [
+      "Informed Minds",
+      "Walnut Creek",
+      "United States",
+      -122.06,
+      37.91
+    ],
+    "BioDataSageMD": [
+      "BioData Sage",
+      "Bethesda",
+      "United States",
+      -77.1,
+      38.98
+    ],
+    "HarrisonburgHS": [
+      "Harrisonburg High School",
+      "Harrisonburg",
+      "United States",
+      -78.87,
+      38.45
+    ],
+    "PhaseGenomicsWA": [
+      "Phase Genomics",
+      "Seattle",
+      "United States",
+      -122.33,
+      47.61
+    ],
+    "YazhouSanya": [
+      "Yazhouwan National Laboratory",
+      "Sanya",
+      "China",
+      109.17,
+      18.35
+    ],
+    "LCBioHangzhou": [
+      "LC-Bio Technologies",
+      "Hangzhou",
+      "China",
+      120.16,
+      30.27
+    ],
+    "SiteKicksNY": [
+      "SiteKicks.ai",
+      "Setauket",
+      "United States",
+      -73.1,
+      40.93
+    ],
+    "AlamyaLA": [
+      "Alamya Health",
+      "Baton Rouge",
+      "United States",
+      -91.14,
+      30.45
+    ],
+    "DiscoveryAL": [
+      "Discovery Life Sciences",
+      "Huntsville",
+      "United States",
+      -86.59,
+      34.73
+    ],
+    "ICRISATMatopos": [
+      "ICRISAT Matopos Research Station",
+      "Bulawayo",
+      "Zimbabwe",
+      28.5,
+      -20.38
+    ],
+    "SevenBridgesRS": [
+      "Seven Bridges",
+      "Belgrade",
+      "Serbia",
+      20.45,
+      44.81
+    ],
+    "ReservoirCA": [
+      "Reservoir Genomics",
+      "Oakland",
+      "United States",
+      -122.27,
+      37.8
+    ],
+    "TuftsMA": [
+      "Tufts University",
+      "Medford",
+      "United States",
+      -71.12,
+      42.41
+    ],
+    "SequentiaES": [
+      "Sequentia Biotech",
+      "Barcelona",
+      "Spain",
+      2.17,
+      41.39
+    ],
+    "AgriLifeDallas": [
+      "Texas A&M AgriLife Research",
+      "Dallas",
+      "United States",
+      -96.77,
+      32.99
+    ],
+    "USDAHilo": [
+      "USDA Pacific Basin Agricultural Research Center",
+      "Hilo",
+      "United States",
+      -155.09,
+      19.7
+    ],
+    "CATASZhanjiang": [
+      "South Subtropical Crops Research Institute, CATAS",
+      "Zhanjiang",
+      "China",
+      110.36,
+      21.27
+    ],
+    "HARCKunia": [
+      "Hawaii Agriculture Research Center",
+      "Kunia",
+      "United States",
+      -158.06,
+      21.41
+    ],
+    "QueenslandNambour": [
+      "Queensland Department of Agriculture and Fisheries",
+      "Nambour",
+      "Australia",
+      152.96,
+      -26.63
+    ],
+    "FaunENordQC": [
+      "FaunENord",
+      "Chibougamau",
+      "Canada",
+      -74.36,
+      49.91
+    ],
+    "454Branford": [
+      "454 Life Sciences",
+      "Branford",
+      "United States",
+      -72.81,
+      41.28
+    ],
+    "KunkelHI": [
+      "Dennis Kunkel Microscopy",
+      "Kailua",
+      "United States",
+      -157.74,
+      21.4
+    ],
+    "KeaauHI": [
+      "",
+      "Keaʻau",
+      "United States",
+      -155.04,
+      19.62
+    ],
+    "SoftberryNY": [
+      "Softberry",
+      "Mount Kisco",
+      "United States",
+      -73.73,
+      41.2
+    ],
+    "USDAbeeMD": [
+      "USDA Bee Research Laboratory",
+      "Beltsville",
+      "United States",
+      -76.93,
+      39.03
+    ],
+    "ChildrensOakland": [
+      "Children’s Hospital and Research Center Oakland",
+      "Oakland",
+      "United States",
+      -122.27,
+      37.84
+    ],
+    "MHPCC": [
+      "Maui High Performance Computing Center",
+      "Kihei",
+      "United States",
+      -156.45,
+      20.75
+    ],
+    "AppliedBiosystemsCA": [
+      "Applied Biosystems",
+      "Foster City",
+      "United States",
+      -122.27,
+      37.56
+    ]
+  },
+  "manual": {
+    "43": {
+      "source": "v2/publications/preprint/2012.Heterotig.pdf",
+      "authors": {
+        "Jared C. Price": "BYU",
+        "Joshua A. Udall": "BYU",
+        "Paul M. Bodily": "BYU",
+        "Judson A. Ward": "NYSAES",
+        "Michael C. Schatz": "I2750212522",
+        "Justin T. Page": "BYU",
+        "James D. Jensen": "BYU",
+        "Quinn O. Snell": "BYU",
+        "Mark J. Clement": "BYU"
+      }
+    }
+  },
+  "affiliations": {
+    "University of Maryland School of Medicine": "I126744593",
+    "The Institute for Genomic Research": "TIGR",
+    "Genome Biology, London": "GB",
+    "Cold Spring Harbor Laboratory": "I2750212522",
+    "Johns Hopkins University": "I145311948",
+    "Fujian Agriculture and Forestry University": "I61057504",
+    "Johns Hopkins School of Medicine": "I145311948",
+    "Clever Canary": "CleverCanarySantaCruz",
+    "Harrisonburg High School": "HarrisonburgHS",
+    "Phase Genomics, Seattle": "PhaseGenomicsWA",
+    "Discovery Life Sciences, Huntsville": "DiscoveryAL",
+    "Charles River Laboratories Australia": "CharlesRiverAU",
+    "Reservoir Genomics": "ReservoirCA",
+    "Softberry Inc., Mount Kisco": "SoftberryNY",
+    "University of Illinois at Urbana-Champaign": "I157725225",
+    "University of Georgia, Athens": "I165733156",
+    "National Taiwan University, Taipei": "I16733864",
+    "University of Nevada, Reno": "I134113660"
+  },
+  "corresponding": {
+    "158": [
+      "enisafgan",
+      "antonnekrutenko",
+      "bjorngruning",
+      "danielblankenberg",
+      "jeremygoecks",
+      "michaelschatz"
+    ],
+    "180": [
+      "garethprice",
+      "antonnekrutenko",
+      "bjorngruning",
+      "michaelschatz"
+    ],
+    "204": [
+      "A5045794083",
+      "antonnekrutenko",
+      "bjorngruning",
+      "michaelschatz",
+      "garethprice"
+    ],
+    "161": [
+      "rosaalcazar",
+      "A5087555123",
+      "joslynnlee",
+      "souravroy"
+    ]
+  },
+  "paper_locations": {
+    "158": {
+      "A5090394262": "I145311948",
+      "A5040875640": "I161046081",
+      "A5015993889": "I161046081",
+      "A5045352497": "I145311948",
+      "A5032899433": "I161046081",
+      "dannonbaker": "I145311948",
+      "A5058980738": "I130769515",
+      "A5029682281": "I161046081",
+      "garethprice": "I165143802",
+      "A5086775972": "I161046081",
+      "A5081605395": "I130769515",
+      "A5030882331": "I130769515",
+      "A5007050739": "I130769515",
+      "A5086460627": "I130769515",
+      "keithsuderman": "I145311948",
+      "A5012506603": "I130769515",
+      "A5044658728": "I161046081",
+      "A5043795166": "I161046081",
+      "nataliekucher": "I145311948",
+      "A5030446017": "I130769515",
+      "A5006502846": "I130769515",
+      "A5111740753": "I165143802",
+      "A5017853825": "I161046081",
+      "A5019620266": "I161046081",
+      "A5074898528": "I145311948",
+      "A5027704744": "I161046081",
+      "158-victorwen": "I145311948",
+      "wolfgangmaier": "I161046081",
+      "158-peterjbriggs": "I28407311",
+      "michaelschatz": "I145311948",
+      "A5138217210": "UniversityofBirminghamBirmingham",
+      "A5066638928": "I139894009",
+      "A5019018593": "I1316902750",
+      "A5138253208": "I1316902750",
+      "A5008595117": "I1316902750",
+      "A5034974535": "I4210100714",
+      "A5101428806": "EMBLEuropeanBioinformaticsInstituteHinxton",
+      "A5040233488": "ErasmusMedicalCenterRotterdam",
+      "A5013915440": "ErasmusMedicalCenterRotterdam",
+      "A5071702017": "ErasmusMedicalCenterRotterdam",
+      "A5056147236": "EPFLLausanne",
+      "A5126409527": "I860889466",
+      "A5013315777": "InstituteofBiomembranesandBioenergeticsBari",
+      "jamestaylor": "I145311948",
+      "A5077343559": "LeidenUniversityMedicalCenterLeiden",
+      "A5075483312": "FrenchMuseumofNaturalHistoryConcarneau",
+      "A5138209644": "NewEnglandBiolabsIpswich",
+      "A5068170446": "I204136569",
+      "A5026299525": "QueenslandCyberInfrastructureFoundationBrisbane",
+      "A5057816946": "QueenslandCyberInfrastructureFoundationBrisbane",
+      "A5044499655": "QueenslandCyberInfrastructureFoundationBrisbane",
+      "A5062293799": "I184942183",
+      "A5027307091": "I130238516",
+      "A5067118759": "I130238516",
+      "A5146665201": "I130238516",
+      "A5017175864": "I130238516",
+      "A5096255201": "I161046081",
+      "A5138279305": "I161046081",
+      "A5046946899": "I161046081",
+      "A5108237249": "UniversityofMelbourneMelbourne",
+      "A5001522124": "UniversityofMelbourneMelbourne",
+      "A5011419869": "UniversityofMelbourneMelbourne",
+      "A5046629951": "I189158943",
+      "A5029498433": "I189158943",
+      "A5048901212": "I135117807",
+      "A5034617878": "VIBGhent",
+      "A5060114066": "VIBGhent",
+      "A5015806935": "VIBGhent",
+      "A5019027500": "AnacondaAustin",
+      "A5010611898": "BCCentreforDiseaseControlVancouver",
+      "A5087600054": "I107606265",
+      "A5078171708": "I4210134249",
+      "A5041142252": "CRS4Pula",
+      "A5004909274": "IOCBPraguePrague",
+      "A5006762468": "I4210119109",
+      "A5060605357": "I124055696",
+      "jeremygoecks": "I165690674",
+      "A5029947667": "I165690674",
+      "158-qianggu": "I165690674",
+      "A5096322332": "I130769515",
+      "A5015170095": "I130769515",
+      "A5051693563": "I130769515",
+      "A5006440422": "GalaxyEmeritusSydney",
+      "A5075852017": "I2802436875",
+      "A5087764384": "UniversityofCapeTownCapeTown",
+      "A5039370686": "I137479271",
+      "A5033323351": "UniversitGrenobleAlpesGrenoble",
+      "A5020288899": "VrijeUniversiteitAmsterdamAmsterdam",
+      "A5018777205": "FrenchMuseumofNaturalHistoryConcarneau",
+      "A5069552188": "INRAEClermontFerrand"
+    },
+    "180": {
+      "A5030446017": "I130769515",
+      "A5096322332": "I130769515",
+      "A5057816946": "I165143802",
+      "A5067604502": "I165143802",
+      "A5081605395": "I130769515",
+      "nataliewhitakerallen": "I145311948",
+      "michaelschatz": "I145311948",
+      "A5015993889": "I161046081",
+      "A5098736555": "I161046081",
+      "A5098736557": "I161046081",
+      "A5103959921": "I161046081",
+      "A5098736558": "I161046081",
+      "A5062039452": "I161046081",
+      "A5096255201": "I161046081",
+      "A5095942956": "I161046081",
+      "A5009679568": "ClermontAuvergneUniversityClermontFerrand",
+      "A5056147236": "EPFLLausanne",
+      "A5048187985": "EPFLLausanne",
+      "A5092401139": "IRISARennes",
+      "michellesavage": "I145311948",
+      "A5095373555": "FrenchMuseumofNaturalHistoryConcarneau",
+      "A5044499655": "QueenslandCyberInfrastructureFoundationBrisbane",
+      "A5026299525": "QueenslandCyberInfrastructureFoundationBrisbane",
+      "A5104309949": "I83399316",
+      "A5088046479": "I139894009",
+      "A5108237249": "UniversityofMelbourneMelbourne",
+      "A5027577862": "UniversityofMelbourneMelbourne",
+      "180-christinahall": "UniversityofMelbourneMelbourne",
+      "A5092062458": "UniversityofMelbourneMelbourne",
+      "A5106502058": "I64351976",
+      "A5017175864": "I130238516",
+      "A5067118759": "I130238516",
+      "A5042203635": "I130238516",
+      "A5146665201": "I130238516",
+      "A5098736556": "AARNetBrisbane",
+      "A5046252398": "CNRSDataTerraBrest",
+      "180-pierremarin": "FrenchInstituteofBioinformaticsVillejuif",
+      "A5006440422": "GalaxyProjectSydney",
+      "A5029682281": "I17937529",
+      "A5008820572": "I11701301",
+      "A5003706908": "IGEPPRennes",
+      "A5087701636": "InstituteforPlantCellularandMolecularBiologyValencia",
+      "A5100637878": "I86467917",
+      "A5029947667": "I165690674",
+      "A5004909274": "I130769515",
+      "A5029555815": "I165143802"
+    },
+    "204": {
+      "A5138208997": "I130769515",
+      "A5045794083": "I130769515",
+      "A5007050739": "I130769515",
+      "A5057816946": "I165143802",
+      "antonnekrutenko": "I130769515",
+      "A5030045803": "I130769515",
+      "keithsuderman": "I145311948",
+      "A5067604502": "I165143802",
+      "A5012506603": "I130769515",
+      "A5075864703": "I145311948",
+      "nataliewhitakerallen": "I145311948",
+      "michaelschatz": "I145311948",
+      "A5082036611": "CYFRONETAGHKrakw",
+      "A5130984739": "I161046081",
+      "A5098736555": "I161046081",
+      "A5127092489": "I161046081",
+      "A5138227181": "I161046081",
+      "A5138235204": "I161046081",
+      "A5138204287": "I161046081",
+      "A5153603349": "I161046081",
+      "A5138231681": "I161046081",
+      "A5094097883": "I161046081",
+      "wolfgangmaier": "I161046081",
+      "A5136742055": "I161046081",
+      "A5034131730": "I161046081",
+      "A5026809981": "I161046081",
+      "A5138279305": "I161046081",
+      "A5094331949": "I161046081",
+      "A5138273307": "I161046081",
+      "A5101781021": "I161046081",
+      "A5043795166": "I161046081",
+      "A5041266113": "I161046081",
+      "A5088703401": "I161046081",
+      "A5058658406": "I161046081",
+      "A5019620266": "I161046081",
+      "A5049243735": "I161046081",
+      "A5095942956": "I161046081",
+      "A5029555815": "AustralianBioCommonsMelbourne",
+      "A5138258492": "AustralianBioCommonsMelbourne",
+      "A5008820572": "AustralianBioCommonsMelbourne",
+      "garethprice": "AustralianBioCommonsMelbourne",
+      "A5004909274": "CESNETPrague",
+      "A5036401237": "CESNETPrague",
+      "A5009679568": "ClermontAuvergneUniversityClermontFerrand",
+      "A5138253208": "I1316902750",
+      "A5019018593": "I1316902750",
+      "A5014429383": "CleverCanarySantaCruz",
+      "A5034974535": "I4210100714",
+      "A5023600280": "EPFLLausanne",
+      "A5038426035": "I4387153960",
+      "A5031671568": "I4387153960",
+      "A5040875640": "EMBLHeidelberg",
+      "A5046292307": "EMBLEuropeanBioinformaticsInstituteHinxton",
+      "A5071702017": "ErasmusMedicalCenterRotterdam",
+      "A5067249308": "ErasmusMedicalCenterRotterdam",
+      "A5136521812": "ErasmusMedicalCenterRotterdam",
+      "A5029009487": "ForschungszentrumJlichBielefeld",
+      "A5082927452": "FreieUniversittBerlinBerlin",
+      "A5138214913": "FrenchArmedForcesBiomedicalResearchInstituteBrtignysurOrge",
+      "A5015993889": "FrenchInstituteofBioinformaticsVillejuif",
+      "A5079219182": "FrenchInstituteofBioinformaticsVillejuif",
+      "A5138233538": "FrenchMuseumofNaturalHistoryConcarneau",
+      "A5126409527": "I860889466",
+      "A5138247240": "I223822909",
+      "A5013315777": "InstituteofBiomembranesandBioenergeticsBari",
+      "A5138222218": "IonescoIssylesMoulineaux",
+      "A5003706908": "IRISARennes",
+      "A5092401139": "IRISARennes",
+      "ahmedawan": "I145311948",
+      "michellesavage": "I145311948",
+      "A5138223234": "LeidenUniversityMedicalCenterLeiden",
+      "A5040233488": "LeidenUniversityMedicalCenterLeiden",
+      "A5138242153": "LS2NNantes",
+      "A5126274903": "I21449261",
+      "A5090394262": "I48633490",
+      "A5010091432": "I3019308854",
+      "A5132903954": "I3019308854",
+      "A5138202398": "MusumnationaldHistoirenaturelleRennes",
+      "A5138220913": "MusumnationaldHistoirenaturelleRennes",
+      "A5103839243": "MusumnationaldHistoirenaturelleRennes",
+      "A5095373555": "MusumnationaldHistoirenaturelleRennes",
+      "A5078173184": "INRAEClermontFerrand",
+      "A5069552188": "INRAEClermontFerrand",
+      "A5138209644": "NewEnglandBiolabsIpswich",
+      "A5033991964": "I1289243028",
+      "A5026299525": "QueenslandCyberInfrastructureFoundationBrisbane",
+      "A5010980857": "I162524378",
+      "A5006374007": "I162524378",
+      "A5138210448": "SciensanoBrussels",
+      "A5132626573": "I39804081",
+      "A5125081805": "SURFUtrecht",
+      "A5016467994": "SwissNationalDataandServiceCenterfortheHumanitiesBasel",
+      "A5011410563": "I84392919",
+      "A5094317896": "I204136569",
+      "A5138263218": "I83399316",
+      "A5138238420": "I83399316",
+      "A5107159116": "I83399316",
+      "A5007281039": "I83399316",
+      "A5052505717": "I83399316",
+      "A5094346607": "I139894009",
+      "A5016008390": "I139894009",
+      "A5066638928": "I139894009",
+      "A5024465358": "UniversityofMelbourneMelbourne",
+      "A5067115833": "UniversityofMelbourneMelbourne",
+      "A5018561825": "UniversitdeRouenNormandieRouen",
+      "A5138217210": "UniversityofBirminghamBirmingham",
+      "A5060285090": "I141945490",
+      "A5056147236": "I114457229",
+      "A5019642047": "UniversityofIsfahanIsfahan",
+      "A5042214881": "UniversityofLjubljanaLjubljana",
+      "A5106502058": "I64351976",
+      "A5046629951": "I189158943",
+      "A5138204295": "I130238516",
+      "A5017175864": "I130238516",
+      "A5146665201": "I130238516",
+      "A5051145897": "I130238516",
+      "A5138251057": "UniversityofMontpellierSavignysurOrge",
+      "A5120608852": "I184942183",
+      "A5138224939": "I135117807",
+      "A5089156376": "I135117807",
+      "A5001528684": "VIBGhent",
+      "A5011731740": "VIBGhent",
+      "A5116593575": "VIBGhent",
+      "A5029629528": "VIBGhent"
+    },
+    "161": {
+      "rosaalcazar": "I2800022262",
+      "A5102944244": "I45442566",
+      "161-rachelarnold": "USFishandWildlifeServiceOnalaska",
+      "A5069755595": "I118458328",
+      "A5038725090": "I2800025162",
+      "michaelcampbell": "I1174212",
+      "kamalchowdhury": "I16892885",
+      "161-katherineelcox": "I145311948",
+      "161-christinadaulton": "I4210090236",
+      "youpingdeng": "UniversityofHawaiiatManoaHonolulu",
+      "161-carlaeaster": "SmithsonianNationalMuseumofNaturalHistoryWashington",
+      "A5019259741": "I4405278018",
+      "shaziahakim": "I142089014",
+      "A5087555123": "I145311948",
+      "nataliekucher": "I145311948",
+      "161-andrewlee": "I920538115",
+      "joslynnlee": "I149471917",
+      "jeffreyleek": "I145311948",
+      "robertmeller": "I6332465",
+      "A5087169838": "UniversidadAnaGMndezCarolina",
+      "161-miguelpmendezgonzalez": "UniversityofPuertoRicoatAguadillaAguadilla",
+      "stephenmosher": "I145311948",
+      "michelenishiguchi": "I156087764",
+      "siddharthpratap": "I118073183",
+      "161-tiffanyrolle": "I4210090236",
+      "souravroy": "UniversityofTexasatElPasoElPaso",
+      "161-rachelsaidi": "MontgomeryCollegeRockville",
+      "michaelschatz": "I145311948",
+      "A5065750703": "I4210090236",
+      "161-jamessniezek": "MontgomeryCollegeGermantownGermantown",
+      "161-edusuarezmartinez": "UniversityofPuertoRicoatPoncePonce",
+      "161-frederickjtan": "CarnegieInstitutionBaltimore",
+      "A5075864703": "I145311948",
+      "161-karriemwatson": "I1299303238",
+      "161-wendywestbroek": "FlatheadValleyCommunityCollegeKalispell",
+      "161-josephwilcox": "NevadaStateCollegeHenderson",
+      "161-carriewright": "I145311948",
+      "xianfaxie": "I11786554"
+    },
+    "P13": {
+      "A5035882129": "ArboretumMA"
+    },
+    "P11": {
+      "A5092628520": "MatchElche"
+    },
+    "P10": {
+      "A5002629506": "I145311948",
+      "A5087520734": "I145311948"
+    },
+    "P9": {
+      "A5084520604": "KataraDoha",
+      "A5030327794": "CBMTMoscow"
+    },
+    "P5": {
+      "A5014429383": "CleverCanarySantaCruz"
+    },
+    "P3": {
+      "A5014429383": "CleverCanarySantaCruz"
+    },
+    "P1": {
+      "A5089833523": "CharlesRiverAU",
+      "A5007968030": "CharlesRiverAU"
+    },
+    "211": {
+      "A5065564162": "VelseraMA",
+      "A5041076559": "InformedMindsCA",
+      "A5160538122": "BioDataSageMD"
+    },
+    "209": {
+      "A5051721434": "I40347166",
+      "A5158697279": "I166337079",
+      "A5100728059": "I141945490",
+      "A5055785853": "I4210095140",
+      "A5014870107": "I201448701"
+    },
+    "201": {
+      "A5119613994": "HarrisonburgHS",
+      "A5121518887": "HarrisonburgHS",
+      "A5013700588": "HarrisonburgHS",
+      "A5121485133": "HarrisonburgHS",
+      "A5121463861": "HarrisonburgHS",
+      "A5121467360": "HarrisonburgHS"
+    },
+    "198": {
+      "A5021986249": "PhaseGenomicsWA",
+      "A5023311480": "PhaseGenomicsWA"
+    },
+    "193": {
+      "A5100349523": "YazhouSanya",
+      "A5163876320": "LCBioHangzhou"
+    },
+    "192": {
+      "A5108990595": "SiteKicksNY"
+    },
+    "187": {
+      "A5031267363": "AlamyaLA"
+    },
+    "178": {
+      "A5087830252": "DiscoveryAL",
+      "178-shall": "DiscoveryAL",
+      "A5066322617": "DiscoveryAL"
+    },
+    "171": {
+      "A5076030630": "ICRISATMatopos",
+      "A5067179451": "I165733156"
+    },
+    "159": {
+      "A5157863520": "SevenBridgesRS",
+      "A5132771439": "SevenBridgesRS"
+    },
+    "156": {
+      "A5046982519": "ReservoirCA"
+    },
+    "153": {
+      "A5046982519": "ReservoirCA"
+    },
+    "149": {
+      "149-alexanderbaumann": "I107606265",
+      "A5062205325": "I107606265",
+      "149-clarebernard": "I107606265",
+      "A5067161385": "I107606265",
+      "A5026190501": "I107606265",
+      "A5030445336": "I107606265",
+      "149-kaanyuksel": "I107606265",
+      "A5053620667": "I107606265",
+      "A5068900515": "I107606265",
+      "A5027457403": "I107606265",
+      "A5046670190": "I107606265",
+      "A5075358557": "I107606265",
+      "A5015395355": "I107606265",
+      "A5053328685": "I107606265",
+      "A5101839780": "I107606265",
+      "A5076448230": "I107606265",
+      "A5021558653": "I174216632",
+      "A5063530956": "I174216632",
+      "A5019675326": "I174216632",
+      "A5064513551": "CleverCanarySantaCruz",
+      "A5061466542": "CleverCanarySantaCruz",
+      "A5065168259": "I4210117453",
+      "A5058147730": "I145311948",
+      "A5086796740": "I4210090236",
+      "A5043367098": "I4210090236",
+      "149-christopherwellington": "I4210090236",
+      "A5062022154": "I4210090236",
+      "A5113954185": "I4210090236",
+      "A5014022632": "I4210090236",
+      "A5087551739": "I112260969",
+      "A5077816398": "I1292894508",
+      "A5111113924": "TuftsMA",
+      "A5085616061": "I185103710",
+      "A5038513397": "I185103710",
+      "A5002172839": "I185103710",
+      "A5049580175": "I185103710",
+      "A5060402368": "I185103710",
+      "A5042021292": "I185103710",
+      "A5013122099": "I185103710",
+      "149-noahwarren": "I185103710",
+      "149-timharris": "I185103710",
+      "A5076415688": "I40347166",
+      "A5067566278": "I901861585",
+      "A5061624565": "I204465549",
+      "A5057508602": "I204465549",
+      "A5014429383": "CleverCanarySantaCruz"
+    },
+    "143": {
+      "A5048534767": "SequentiaES"
+    },
+    "122": {
+      "A5056905368": "I145311948"
+    },
+    "113": {
+      "A5005627978": "I157725225",
+      "113-margotparis": "I154338468",
+      "A5072245974": "I165733156",
+      "A5000562062": "I157725225",
+      "A5011133470": "I165733156",
+      "113-tehyanghwa": "I16733864",
+      "113-shuminkao": "I16733864",
+      "113-jaeyoungchoi": "I57206974",
+      "A5071009374": "AgriLifeDallas",
+      "113-jiansong": "I33213144",
+      "A5019308645": "I134113660",
+      "A5009384271": "I134113660",
+      "A5024104013": "I117965899",
+      "113-traciematsumoto": "USDAHilo",
+      "113-qingsongwu": "CATASZhanjiang",
+      "A5051453633": "I119454577",
+      "113-shaolingzhang": "I119454577",
+      "113-peterboches": "USDAHilo",
+      "113-chihweitung": "I16733864",
+      "A5111511574": "HARCKunia",
+      "113-geocoppensdeeckenbrugge": "I19894307",
+      "113-garthmsanewski": "QueenslandNambour",
+      "113-michaeldpurugganan": "I57206974",
+      "A5026156993": "I165733156",
+      "113-christianlexer": "I129774422"
+    },
+    "99": {
+      "A5061323040": "FaunENordQC"
+    },
+    "56": {
+      "A5060345966": "454Branford",
+      "A5082730880": "454Branford"
+    },
+    "52": {
+      "A5082730880": "454Branford"
+    },
+    "53": {
+      "A5112144695": "KunkelHI",
+      "A5082261867": "KeaauHI"
+    },
+    "32": {
+      "A5036398040": "SoftberryNY",
+      "A5014330375": "SoftberryNY",
+      "A5051685875": "SoftberryNY"
+    },
+    "28": {
+      "A5082974045": "USDAbeeMD",
+      "A5005658482": "I91045830"
+    },
+    "27": {
+      "A5010799945": "ChildrensOakland"
+    },
+    "12": {
+      "12-youngsuseo": "I84218800",
+      "12-malineesriariyanum": "I84218800"
+    },
+    "11": {
+      "A5013629714": "MHPCC",
+      "A5079299552": "AppliedBiosystemsCA"
+    },
+    "8": {
+      "A5044416621": "I926574661"
+    }
+  },
+  "full_byline": [
+    "158",
+    "180",
+    "204",
+    "161"
+  ],
+  "additional_authors": {
+    "P3": {
+      "Michael Schatz": "I145311948"
+    }
+  },
+  "merge_ids": {
+    "A5003594297": "A5009679568",
+    "A5063629591": "A5126274903",
+    "A5088709542": "A5126409527",
+    "A5056084730": "A5138253208",
+    "A5018311228": "A5138209644",
+    "A5082971131": "A5146665201",
+    "A5054086393": "A5138279305",
+    "161-jennifervessio": "A5075864703",
+    "A5013377183": "A5138217210",
+    "161-mariaalvarez": "A5102944244",
+    "161-mentewabayalew": "A5069755595",
+    "161-lylegbest": "A5038725090",
+    "161-karlafuller": "A5019259741",
+    "161-avamhoffman": "A5087555123",
+    "161-loydabmendez": "A5087169838",
+    "161-shurjoksen": "A5065750703",
+    "P13-morganaster": "A5034124414",
+    "P11-nakibhossain": "A5130943826",
+    "P9-williamdetrich": "A5016895478",
+    "P9-thomasgilbert": "A5053180525",
+    "P9-bradleyshaffer": "A5024775893",
+    "A5012560979": "A5014429383",
+    "A5008248864": "A5014429383",
+    "P1-richardmccombie": "A5068226921",
+    "A5117541753": "A5051721434",
+    "A5158704153": "A5014870107",
+    "171-thomashpendergast": "A5067179451",
+    "28-scottrcornman": "A5082974045",
+    "28-spencerjjohnston": "A5005658482",
+    "8-svenfindeiss": "A5044416621",
+    "113-robertvanburen": "A5005627978",
+    "113-hongyezhou": "A5072245974",
+    "113-chingmanwai": "A5000562062",
+    "113-haowang": "A5011133470",
+    "113-anupmasharma": "A5071009374",
+    "113-woncyim": "A5019308645",
+    "113-johnccushman": "A5009384271",
+    "113-robertepaull": "A5024104013",
+    "113-junwu": "A5051453633",
+    "113-mingliwang": "A5111511574",
+    "113-jeffreylbennetzen": "A5026156993"
+  },
+  "display_names": {
+    "A5087551739": "Denis Yuen",
+    "A5014429383": "David Rogers"
+  }
+}
